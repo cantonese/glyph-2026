@@ -1,0 +1,20 @@
+{
+ "b052eba3790e54c02a36707b9ea46ccd4d05e53ed72300dbea17b519305922bd": {
+  "char": "港",
+  "where": "Kai_Guide.pdf, image XObject 102 (100 x 81 stencil mask), drawn 14 times",
+  "evidence": "every occurrence stands where 港 belongs (香_電腦漢字…, 《香_增補字符集》, 香_特別行政區政府, 香_教育學院, …); the Song guide's identical sentences read 香港 as text; glyph.pdf's own Kai table title draws its 港 as a picture the same way (DFPHKStdKai-Md-HK-BF lacks the glyph)",
+  "decided": "2026-11-30"
+ },
+ "bddf4f2b775be0b83a18ddec213a5c1165ae0a6b924d989b634051d7aadce66b": {
+  "char": "港",
+  "where": "Kai_Guide.pdf, image XObject 107: the title (p. 1, bold, 20 pt)",
+  "evidence": "香_電腦漢字楷體字形參考指引; the Song guide's title reads 香港電腦漢字宋體(印刷體)字形參考指引; the bold 港 the font lacks, as XObject 102 is for the body",
+  "decided": "2026-11-30"
+ },
+ "8b07781c1a216e6b68c7dbb3f2ffa803f9a68510bcb4d6c07830fbaad11d8b5f": {
+  "char": "港",
+  "where": "Kai_Guide.pdf, image XObject 45: heading 5 (p. 5, bold)",
+  "evidence": "《香_電腦漢字楷體字形基礎部件表》; the Song guide's heading 5 reads 《香港電腦漢字宋體(印刷體)字形基礎部件表》; the bold 港 the font lacks, as XObject 102 is for the body",
+  "decided": "2026-11-30"
+ }
+}

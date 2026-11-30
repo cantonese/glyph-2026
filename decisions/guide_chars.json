@@ -1,0 +1,8 @@
+{
+ "⋯": {
+  "char": "…",
+  "where": "Song_Guide.pdf p. 6, notes 6.1 and 6.2: “⋯⋯” twice (4 characters); Big5 A14B in 華康標準宋體, a Type0 font /ETenms-B5-H with no ToUnicode, so a reader takes the character from Adobe's CNS1 tables (CID 110 -> U+22EF)",
+  "evidence": "Big5 A14B is U+2026 in Microsoft's Big5 (cp950), which Word 2002 used, and every font in inputs.lock.json encodes that glyph at U+2026, none at U+22EF (set in U+22EF, Typst fell back to Libertinus Serif); the Kai guide's identical sentences (Kai_Guide.pdf p. 6, embedded font with ToUnicode) read “……” as U+2026; glyph-2026's tables write the same mark (glyph.pdf's “……” pictures) as U+2026. Stage 1 keeps the source untouched; stages 2 and 3 set U+2026",
+  "decided": "2026-11-30"
+ }
+}

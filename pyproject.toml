@@ -1,0 +1,16 @@
+[project]
+name = "glyph-pdf"
+version = "0.1.0"
+description = "glyph.pdf (HK government 2002 Kai/Song glyph guide) to glyph-2026.pdf, with a chain of custody"
+requires-python = ">=3.12,<3.13"
+dependencies = [      # the versions the outputs were built and checked with
+    "fonttools==4.69.1",
+    "freetype-py==2.5.1",
+    "numpy==2.5.5",
+    "pillow==13.0.0",
+    "pymupdf==2.2",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"

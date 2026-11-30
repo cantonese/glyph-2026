@@ -1,0 +1,188 @@
+{
+ "inputs": {
+  "Arial.ttf": {
+   "path": "inputs/Arial.ttf",
+   "source": "macOS 15 system font",
+   "stages": [
+    "1",
+    "2"
+   ],
+   "sha256": "525979822591a3447cfc49d943d6f7683508e25543407871c0ed8fed05fd2bd9"
+  },
+  "DFFK_S3.ttc": {
+   "path": "inputs/DFFK_S3.ttc",
+   "source": "DynaFont 華康香港標準宋體 DFHKStdSong-B5 (installed DynaFont library)",
+   "stages": [
+    "2"
+   ],
+   "optional": [
+    "3"
+   ],
+   "sha256": "d5e4d334e3c46985a0c3ef7a5e4f240fb19846daec339eae226fedd598e43ece"
+  },
+  "DFFN_K4.ttc": {
+   "path": "inputs/DFFN_K4.ttc",
+   "source": "DynaFont 華康香港標準楷書 DFHKStdKai-B5 / DFPHKStdKai-B5 (installed DynaFont library)",
+   "stages": [
+    "2"
+   ],
+   "optional": [
+    "3"
+   ],
+   "sha256": "a57675e77ccc8ce220330d1fd65098e338364804e99a0e7dad662f5882f1732a"
+  },
+  "DFFN_K5.ttc": {
+   "path": "inputs/DFFN_K5.ttc",
+   "source": "DynaFont 華康標楷體 DFKaiShuW5-B5 (installed DynaFont library)",
+   "stages": [
+    "2"
+   ],
+   "sha256": "4fe794c49237cc14a756df9205866b69595d192b5c6d4992602fa441079e68f2"
+  },
+  "DFFN_M3.ttc": {
+   "path": "inputs/DFFN_M3.ttc",
+   "source": "DynaFont 華康細明體 DFMingLight-B5 (installed DynaFont library)",
+   "stages": [
+    "2",
+    "3"
+   ],
+   "sha256": "2f7c92a046db2c38e40852900c53fda3c6c2a7c30d697f211a4229c2cc76d7e2"
+  },
+  "DFPHKNewStdKai-B5.ttf": {
+   "path": "inputs/DFPHKNewStdKai-B5.ttf",
+   "source": "DynaFont 華康香港新標準楷書 DFPHKNewStdKai-B5 Version 5.20 (PolyU ITF edition, (c) 2017 DynaComware) (installed DynaFont library)",
+   "stages": [],
+   "optional": [
+    "3"
+   ],
+   "sha256": "e4e4f92ee491b4440c5c6df5e84d36f0020b9b1be2771b7178da4d36776b2c6e"
+  },
+  "DFSongSd.ttf": {
+   "path": "inputs/DFSongSd.ttf",
+   "source": "DynaComware 華康標準宋體 DFSongStd Version 1.04 (head created 2002-04-30; Mac build: mort table, Mac Big5 names) — the font Song_Guide.pdf names for its text, not embedded there",
+   "stages": [
+    "1"
+   ],
+   "sha256": "ed16a9558814e0d6e047389a6e45b5fac049c19629283e7445ef919e8b4008ea"
+  },
+  "ETen-B5-H": {
+   "path": "inputs/ETen-B5-H",
+   "source": "Adobe cmap-resources https://raw.githubusercontent.com/adobe-type-tools/cmap-resources/f5cf3bca7fdfeaceb77aa82847e974f2306c20b4/Adobe-CNS1-7/CMap/ETen-B5-H — Big5 (ETen) code -> Adobe-CNS1 CID, base of ETenms-B5-H",
+   "url": "https://raw.githubusercontent.com/adobe-type-tools/cmap-resources/f5cf3bca7fdfeaceb77aa82847e974f2306c20b4/Adobe-CNS1-7/CMap/ETen-B5-H",
+   "stages": [
+    "1"
+   ],
+   "sha256": "b6e5e42d94f6642842f6a42445c1df29d3874c6d1a91a38a05c9d7e4b57f0ce6"
+  },
+  "ETenms-B5-H": {
+   "path": "inputs/ETenms-B5-H",
+   "source": "Adobe cmap-resources https://raw.githubusercontent.com/adobe-type-tools/cmap-resources/f5cf3bca7fdfeaceb77aa82847e974f2306c20b4/Adobe-CNS1-7/CMap/ETenms-B5-H — the CMap Song_Guide.pdf's Type0 fonts use (ETen-B5-H + proportional ASCII)",
+   "url": "https://raw.githubusercontent.com/adobe-type-tools/cmap-resources/f5cf3bca7fdfeaceb77aa82847e974f2306c20b4/Adobe-CNS1-7/CMap/ETenms-B5-H",
+   "stages": [
+    "1"
+   ],
+   "sha256": "051a38392481d6069608f41962ef9393e142797a8977d7f7fbd534b051a6e231"
+  },
+  "Helvetica.ttc": {
+   "path": "inputs/Helvetica.ttc",
+   "source": "macOS 15 system font",
+   "stages": [
+    "1",
+    "2",
+    "3"
+   ],
+   "sha256": "25eceb458d4baf628ee0b6a135a9f8ac5ec7b2826646720834bd2bf00dfc825a"
+  },
+  "Kai_Guide.pdf": {
+   "path": "inputs/Kai_Guide.pdf",
+   "source": "https://web.archive.org/web/20040408063153id_/http://glyph.iso10646hk.net:80/doc/Kai_Guide.pdf — the Kai guide (glyph.pdf pp. 7-12) as born-digital PDF, Distiller 4.0, 2002-02-20",
+   "url": "https://web.archive.org/web/20040408063153id_/http://glyph.iso10646hk.net:80/doc/Kai_Guide.pdf",
+   "stages": [
+    "1",
+    "2",
+    "3"
+   ],
+   "sha256": "3cc5d4e7ce90fdfa71d6a8731694981abf297d6ca179a9c2b0a2ff8fc6af9a1e"
+  },
+  "Song_Guide.pdf": {
+   "path": "inputs/Song_Guide.pdf",
+   "source": "https://web.archive.org/web/20220628113647id_/http://glyph.iso10646hk.net/doc/Song_Guide.pdf — the Song guide (glyph.pdf pp. 53-58) as born-digital PDF, Word + PDFWriter 4.0, 2002-02-20; 2004-04-14 capture identical",
+   "url": "https://web.archive.org/web/20220628113647id_/http://glyph.iso10646hk.net/doc/Song_Guide.pdf",
+   "stages": [
+    "1",
+    "2",
+    "3"
+   ],
+   "sha256": "3e3a1b52f1fbe09eb1b3625dfbaa9861f0c429ef15f5ca3ba41c0cd92b7f59b9"
+  },
+  "Times New Roman Bold.ttf": {
+   "path": "inputs/Times New Roman Bold.ttf",
+   "source": "macOS 15 system font",
+   "stages": [
+    "1",
+    "2",
+    "3"
+   ],
+   "sha256": "50f5b1f27b7d34621090e437e8b1dd4510a22d2823fc876b3286bed327b64bbb"
+  },
+  "Times New Roman Italic.ttf": {
+   "path": "inputs/Times New Roman Italic.ttf",
+   "source": "macOS 15 system font",
+   "stages": [],
+   "optional": [
+    "3"
+   ],
+   "sha256": "7bb99c3a67697fbce15ab66d806d9a2151432ce1dab2eaba4156e1251da486c0"
+  },
+  "Times New Roman.ttf": {
+   "path": "inputs/Times New Roman.ttf",
+   "source": "macOS 15 system font",
+   "stages": [
+    "1",
+    "2",
+    "3"
+   ],
+   "sha256": "f3b4ffff71c2a0c7227d37497683b2498fb2d0a4e8beae26f022e3ccfcaabfa3"
+  },
+  "UniCNS-UTF32-H": {
+   "path": "inputs/UniCNS-UTF32-H",
+   "source": "Adobe cmap-resources https://raw.githubusercontent.com/adobe-type-tools/cmap-resources/f5cf3bca7fdfeaceb77aa82847e974f2306c20b4/Adobe-CNS1-7/CMap/UniCNS-UTF32-H — Unicode -> Adobe-CNS1 CID",
+   "url": "https://raw.githubusercontent.com/adobe-type-tools/cmap-resources/f5cf3bca7fdfeaceb77aa82847e974f2306c20b4/Adobe-CNS1-7/CMap/UniCNS-UTF32-H",
+   "stages": [
+    "1"
+   ],
+   "sha256": "be10503afb2d8c081c8ceb62d39b107f23022646e3204d99c0a9e9b4c441b9b8"
+  },
+  "glyph.pdf": {
+   "path": "inputs/glyph.pdf",
+   "source": "https://www.ccli.gov.hk/doc/glyph.pdf — HK government 2002 guide 《香港電腦漢字楷體／宋體字形參考指引》 (Acrobat Distiller 5.0.5, 2002-02-21; modified 2016-12-14), 98 pp",
+   "url": "https://www.ccli.gov.hk/doc/glyph.pdf",
+   "stages": [
+    "1",
+    "2",
+    "3"
+   ],
+   "sha256": "b8e21986eaf6c1ef0421e72e4ae65b1c5ec712029b0b6040d88dea2213ad09a2"
+  },
+  "kaiu.ttf": {
+   "path": "inputs/kaiu.ttf",
+   "source": "Windows XP Professional SP3 zh-TW ISO I386/KAIU.TT_: 標楷體 DFKai-SB 3.00 (PostScript name DFKaiShu-SB-Estd-BF",
+   "stages": [
+    "1",
+    "2",
+    "3"
+   ],
+   "sha256": "041456a6fbc8325432e4d1a8e4e362553f4a1d0e5a48d03caac211dca4eeecfd"
+  },
+  "mingliu.ttc": {
+   "path": "inputs/mingliu.ttc",
+   "source": "Windows XP Professional SP3 zh-TW ISO I386/MINGLIU.TT_: MingLiU / PMingLiU 3.21",
+   "stages": [
+    "1",
+    "2",
+    "3"
+   ],
+   "sha256": "9bc01c3ebb2599044984292cb8fc20b22784ab8741f4320f4fbc27d17be46d09"
+  }
+ }
+}

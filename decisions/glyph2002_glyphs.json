@@ -1,0 +1,3957 @@
+{
+ "25d100241540aa7405466c51f9b4b76af8a97337": {
+  "char": "乇",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.967",
+  "kai_xref": 566
+ },
+ "94108eda88ca05eb0196c0cfb780a55ef072c607": {
+  "char": "點",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.959",
+  "kai_xref": 1139
+ },
+ "94212604ac2d0a49a7395032df5ec5a55d58bac8": {
+  "char": "真",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.974",
+  "kai_xref": 2508
+ },
+ "9644eaa2f2f6adf33e10a9d50c342d0478d24934": {
+  "char": "堇",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.961",
+  "kai_xref": 2924
+ },
+ "ce205731bf35177b6840d76fbd8f3bb7f16c1c69": {
+  "char": "照",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.957",
+  "kai_xref": 7698
+ },
+ "0aff94e109588921c17f0a6a2ecc3ff037279b9d": {
+  "char": "源",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.952",
+  "kai_xref": 7699
+ },
+ "b3c3c2998f9583997fbceaaf2b298b827ebfea55": {
+  "char": "會",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.962",
+  "kai_xref": 7700
+ },
+ "f1a80559d1ca3f4b67a712eac3d44182551b862b": {
+  "char": "意",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.961",
+  "kai_xref": 7701
+ },
+ "de56709a933896b7698f2e7a31e4d12ba23429c8": {
+  "char": "相",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.965",
+  "kai_xref": 7702
+ },
+ "6282969257955c7eb2e5a2503d63d639a1fc1337": {
+  "char": "為",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.966",
+  "kai_xref": 7703
+ },
+ "d2453b0822a3ce1a08e94f173bb6f07f86ba093c": {
+  "char": "段",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.973",
+  "kai_xref": 7704
+ },
+ "72e2edf6eaae0fc1143774036fb0a822aae4aec8": {
+  "char": "是",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.97",
+  "kai_xref": 7705
+ },
+ "8013cee3e05f6cf01ae01f60874f16d4dcb5c679": {
+  "char": "按",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.964",
+  "kai_xref": 7706
+ },
+ "646c97a72adff2b7f098c25ed2d97dba05dff3fa": {
+  "char": "則",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.949",
+  "kai_xref": 7707
+ },
+ "2a35919c583155dc1ee9be31ef2634a612638b15": {
+  "char": "}",
+  "source": "Times New Roman at 75 px/em (with General Punctuation), IoU 0.651",
+  "kai_xref": 7708
+ },
+ "fb28ae9d1378556f392190b47fbe56cc401c7a44": {
+  "char": "{",
+  "source": "Times New Roman at 75 px/em (with General Punctuation), IoU 0.716",
+  "kai_xref": 7709
+ },
+ "edfe8271e655b9c3f1bf55978195b7f6933ecad4": {
+  "char": "S",
+  "source": "Times New Roman at 75 px/em (with General Punctuation), IoU 0.547",
+  "kai_xref": 7710
+ },
+ "f65773d476cb6ced0f5b2b0ad3d286620cf6e50a": {
+  "char": "O",
+  "source": "Times New Roman at 75 px/em (with General Punctuation), IoU 0.83",
+  "kai_xref": 7711
+ },
+ "93bc8bda5c72ceb2a1c87c260158747bc9f618b9": {
+  "char": "I",
+  "source": "Times New Roman at 75 px/em (with General Punctuation), IoU 0.846",
+  "kai_xref": 7712
+ },
+ "b162e7b209eece6b87c22370d285fe64868cdece": {
+  "char": "F",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7713
+ },
+ "f9daff2179a72b24e7490fee6748e7bcaba5ed26": {
+  "char": "E",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7714
+ },
+ "204059c8d456e4fb472f564f1c5ab62cb0a7bb24": {
+  "char": "D",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7715
+ },
+ "3cbe795efed7ec86454994cfce4b15e562ecd8c7": {
+  "char": "C",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7716
+ },
+ "9608fe75353b8d39fec52a45f7fc0de087c44ded": {
+  "char": "B",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7717
+ },
+ "cde2c21255332ac3ec83b4b7767efea8dd970fd9": {
+  "char": "A",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7718
+ },
+ "53446a32fbefd5372359ae6412530ca8d69910b9": {
+  "char": "9",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7719
+ },
+ "f464eb8922fd36fa269559dd5853ad244137c10f": {
+  "char": "8",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7720
+ },
+ "9a2a6c94d97dfbf001e1bf0da440c00c6c424cfe": {
+  "char": "7",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7721
+ },
+ "c3d01570ccb5b2b2e0e6fad80436520cd428dd67": {
+  "char": "6",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7722
+ },
+ "2927d555d1b39a73d5f19746f8d17957cbd438cd": {
+  "char": "5",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7723
+ },
+ "d511a971e6c910746d06a258a126ace15cb131b4": {
+  "char": "4",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7724
+ },
+ "8b5bf66e70504db51d8031c58d89345a8af3a168": {
+  "char": "3",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7725
+ },
+ "5a2e47e7d5e6ffdaab9d2a0d6876b8d0d9a780ec": {
+  "char": "2",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7726
+ },
+ "1b0175ce2caa2054533c3efdc84f77631fb93e88": {
+  "char": "1",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7727
+ },
+ "514f4351febecf5d41b573a41109436fc8f9c686": {
+  "char": "0",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7728
+ },
+ "a409c0ddf914d1f40a6ae9afcbecbfacc6f6d0a5": {
+  "char": "﹐",
+  "source": "DFKaiShu-W5 at 75 px/em (with General Punctuation), IoU 0.828",
+  "kai_xref": 7729
+ },
+ "600d4713bfd91e1b132c33d09f9cd38169736cf6": {
+  "char": ")",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7730
+ },
+ "037e99744ec4ca82c87ac57cfaf67b951c41f468": {
+  "char": "(",
+  "source": "text layer: brackets 5 apart / hex digits voted against the examples' Helvetica codes",
+  "kai_xref": 7731
+ },
+ "3057194cda89affd623ae40ec2299b158c8a679e": {
+  "char": "\"",
+  "source": "Times New Roman at 75 px/em (with General Punctuation), IoU 0.901",
+  "kai_xref": 7732
+ },
+ "8cb7f226047cf9fc4fb1943a9e899648ebbd1432": {
+  "char": "”",
+  "source": "DFKaiShu-W5 at 75 px/em (with General Punctuation), IoU 0.828",
+  "kai_xref": 7733
+ },
+ "2226f9f97fc9f4281461538b8ad86fb34c1a107d": {
+  "char": "“",
+  "source": "DFKaiShu-W5 at 75 px/em (with General Punctuation), IoU 0.841",
+  "kai_xref": 7734
+ },
+ "e13deb6204ffe9c9a3079ef5b106296e461c6e24": {
+  "char": ")",
+  "source": "no font matched (IoU < 0.53); bracket by shape, wrapping codes like (514C) in component 83's note",
+  "kai_xref": 7735
+ },
+ "231cadeb8ead9e170b0664ab896452e29375e803": {
+  "char": "(",
+  "source": "no font matched (IoU < 0.53); bracket by shape, wrapping codes like (514C) in component 83's note",
+  "kai_xref": 7736
+ },
+ "326b9be31173b5ab1d5592764169ae1b2291edbe": {
+  "char": "︰",
+  "source": "DFKaiShu-W5 at 75 px/em (with General Punctuation), IoU 0.874",
+  "kai_xref": 7737
+ },
+ "2f652ac9e667b7d8944f1434b36940d1a6142e59": {
+  "char": "。",
+  "source": "DFKaiShu-W5 at 75 px/em (with General Punctuation), IoU 0.744",
+  "kai_xref": 7738
+ },
+ "48c6e6c42d2fe2bf1d8d1168233872153897880c": {
+  "char": "，",
+  "source": "DFKaiShu-W5 at 75 px/em (with General Punctuation), IoU 0.772",
+  "kai_xref": 7739
+ },
+ "0febddd6dbac328e4eb52786fd7b6116ae829537": {
+  "char": "在",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.956",
+  "kai_xref": 7740
+ },
+ "c73c9bfd1e7a41dc28b391a45bb39ede5574aff1": {
+  "char": "地",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.955",
+  "kai_xref": 7741
+ },
+ "4a369ee4bef79822c441eeb5ec61d590c8119c40": {
+  "char": "同",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.971",
+  "kai_xref": 7742
+ },
+ "d8d1f4538a4d09414f6a8a6b7b36aa0d18af8d4d": {
+  "char": "件",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.971",
+  "kai_xref": 7743
+ },
+ "2c46310dda3baeec95e2695e41b1014bf9272edd": {
+  "char": "亦",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.968",
+  "kai_xref": 7744
+ },
+ "f74589ebcaad42c42dd11a3e3f3da2b3e28b8847": {
+  "char": "用",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.975",
+  "kai_xref": 7745
+ },
+ "bc200003b83301e45986f36fe45be52da50bbc21": {
+  "char": "末",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.977",
+  "kai_xref": 7746
+ },
+ "72f0a37c0c75aaa666faf983987a8146c939c589": {
+  "char": "市",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.915",
+  "kai_xref": 7747
+ },
+ "69128d4d41534428c28135867cd11294ce5014e4": {
+  "char": "四",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.96",
+  "kai_xref": 7748
+ },
+ "ddfa0ee7e2455957f537f9f592e14cd268075a47": {
+  "char": "只",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.964",
+  "kai_xref": 7749
+ },
+ "311fda8dd5fb821f03a519011de04ff8f071afda": {
+  "char": "另",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.97",
+  "kai_xref": 7750
+ },
+ "8b90b108f1f341cc1b59c6f71a13638ceb1ac746": {
+  "char": "右",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.97",
+  "kai_xref": 7751
+ },
+ "dd6d927d4815494fdd47dd6ada93c83b32a81541": {
+  "char": "可",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.977",
+  "kai_xref": 7752
+ },
+ "8db4889818d3b31ab7fc10a32b74c30cc7e0a56d": {
+  "char": "卯",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.971",
+  "kai_xref": 7753
+ },
+ "14fff300826b7dc3aeff6ba94b290aea00f67a27": {
+  "char": "出",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.945",
+  "kai_xref": 7754
+ },
+ "39d07aee0392bc047c27bcf0caba50aa1ff732e4": {
+  "char": "以",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.965",
+  "kai_xref": 7755
+ },
+ "d6bab37797f25dfa3886b1bde88df8e6866b941b": {
+  "char": "主",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.968",
+  "kai_xref": 7756
+ },
+ "e1625c31ebbaf245ac37f79ed14e2160cd20812b": {
+  "char": "丙",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.969",
+  "kai_xref": 7757
+ },
+ "bc1aa78bb8c9bfa04b63e6401d67365f36d10b01": {
+  "char": "比",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.962",
+  "kai_xref": 7758
+ },
+ "32eeedc78ac5691a8610f04fa627ebecc1a1b0ff": {
+  "char": "月",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.972",
+  "kai_xref": 7759
+ },
+ "e2ef20ae64e52563b1700e17b547bbf0912727f8": {
+  "char": "心",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.978",
+  "kai_xref": 7760
+ },
+ "fa5f5008801cd80e50c93c8de89cb5dfcc14f936": {
+  "char": "港",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.961",
+  "kai_xref": 7761
+ },
+ "dc51495cd207f7bcf1bd1975eb5ccf014748bc31": {
+  "char": "曾",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.967",
+  "kai_xref": 7762
+ },
+ "1695377fe090bf7652b4fa036bfd07572d835e7e": {
+  "char": "部",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.94",
+  "kai_xref": 7763
+ },
+ "8ad1dc7974ccdfa39d8664eef2be13551193d70f": {
+  "char": "透",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.955",
+  "kai_xref": 7764
+ },
+ "a2dab3935cef2fa01fb3df2945f0119f7273d6c5": {
+  "char": "折",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.967",
+  "kai_xref": 7765
+ },
+ "ee9a1922eb764018bccf7d470ee22d415db1ab9c": {
+  "char": "把",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.969",
+  "kai_xref": 7766
+ },
+ "d7ac6cdd5a1f6992d26d353f7ce3aa3384c9af29": {
+  "char": "形",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.948",
+  "kai_xref": 7767
+ },
+ "947d50867b5f61db0f7cd2a9fc29017afd984fcd": {
+  "char": "孝",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.963",
+  "kai_xref": 7768
+ },
+ "01b05b703410d252a96b05ae5f4fdc094c87a289": {
+  "char": "含",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.96",
+  "kai_xref": 7769
+ },
+ "61ab633faf13fd5d7e5f0388fb91533ae25bb7b0": {
+  "char": "卵",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.958",
+  "kai_xref": 7770
+ },
+ "a2ef23443fcc05a4130255351fbb8c81becce73a": {
+  "char": "別",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.961",
+  "kai_xref": 7771
+ },
+ "0e334c695507e9b1159bde0f0adb287a6a91c6cb": {
+  "char": "兑",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.719",
+  "kai_xref": 7772
+ },
+ "6c9af9255e8693305aabc03ce7d4605c2b21fc15": {
+  "char": "作",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.968",
+  "kai_xref": 7773
+ },
+ "2e9691ef2736571571a0b4992fbbe2e3877b6034": {
+  "char": "似",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.969",
+  "kai_xref": 7774
+ },
+ "d02f166193051df580d38ea8c0feae4c6f1b7daa": {
+  "char": "考",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.968",
+  "kai_xref": 7775
+ },
+ "6b49558db8cd161a466be5728c5bebe20aaee6c3": {
+  "char": "老",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.949",
+  "kai_xref": 7776
+ },
+ "152be065520aaf0e2694bb6a66598b531b9383c0": {
+  "char": "此",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.972",
+  "kai_xref": 7777
+ },
+ "e650372d14e52b927d2698ea7259dbc6235425c6": {
+  "char": "有",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.956",
+  "kai_xref": 7778
+ },
+ "cab89f11198cbef741428265b2ac499bdd5d2e8f": {
+  "char": "旨",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.968",
+  "kai_xref": 7779
+ },
+ "ef469ee396f4c322c286b4f00343271f349bd6d2": {
+  "char": "字",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.975",
+  "kai_xref": 7780
+ },
+ "193f4d47354a0c4e362fe1e3a7c2c5222325626d": {
+  "char": "賣",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.658; lowest-confidence reading: sits lower in its frame than the font's glyph",
+  "kai_xref": 7803
+ },
+ "4211ddedfd9f074e6faaffff17b8d82f4cd6968c": {
+  "char": "豎",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.962",
+  "kai_xref": 7804
+ },
+ "1ec225ee44a8b376d2c9a9b86ce22b1601b3495e": {
+  "char": "編",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.96",
+  "kai_xref": 7805
+ },
+ "6313eb8b4abd1aa2179081c0587e4136137dcac7": {
+  "char": "碼",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.966",
+  "kai_xref": 7806
+ },
+ "27dd3fd6ffe64f438ef49b9ef85b90f1a2185db1": {
+  "char": "分",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.97",
+  "kai_xref": 7807
+ },
+ "df9ccbcdd5401b31044992ed6b67eb70c0253685": {
+  "char": "內",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.965",
+  "kai_xref": 7808
+ },
+ "2479d6e524681a5361b9319cf9475eb8e87d95c7": {
+  "char": "五",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.977",
+  "kai_xref": 7809
+ },
+ "d7f664e19aebeab77eb54c83bdd66b1b4c0fc365": {
+  "char": "中",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.915",
+  "kai_xref": 7810
+ },
+ "aae09b25e05f3d76f3b1036b96fef9ff4ff7ed33": {
+  "char": "不",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.968",
+  "kai_xref": 7811
+ },
+ "34b7c4e882dd1ddce1b34e587558b001333e67f3": {
+  "char": "下",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.952",
+  "kai_xref": 7812
+ },
+ "bf39c8ebb42d03fda1c9304959f4bfc690ae88ed": {
+  "char": "九",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.974",
+  "kai_xref": 7813
+ },
+ "f8eeb9a719ed4da3988c4411bb0ca2f2831f130b": {
+  "char": "集",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.959",
+  "kai_xref": 7814
+ },
+ "05ac6278eee6d493fdff2f47000b6e19e9b8f50b": {
+  "char": "間",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.958",
+  "kai_xref": 7815
+ },
+ "cf66c200c651112919ed6fd48c89c892593e4196": {
+  "char": "筆",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.964",
+  "kai_xref": 7816
+ },
+ "bf896331e0f8df964b8f0c2ed226ef6760d20006": {
+  "char": "原",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.968",
+  "kai_xref": 7817
+ },
+ "9c5b519b3bd039a187d7bec30b968329c4414756": {
+  "char": "倉",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.966",
+  "kai_xref": 7818
+ },
+ "47db512ec43cecc838c33771b8b4033ef2b5517e": {
+  "char": "香",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.97",
+  "kai_xref": 7819
+ },
+ "815845221cc6ea8d65014fd13fd90edefcd24e74": {
+  "char": "首",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.962",
+  "kai_xref": 7820
+ },
+ "7b4a9a51b87aeef0dc436275d2ccd9cfd658ee5b": {
+  "char": "韋",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.969",
+  "kai_xref": 7821
+ },
+ "7a9c76fe7c3bd36677fac25e7440f9fb1654d900": {
+  "char": "穿",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.966",
+  "kai_xref": 7822
+ },
+ "8c49eda5dc344f9672e89ffeaf71ae9f51e41b01": {
+  "char": "非",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.966",
+  "kai_xref": 7840
+ },
+ "e906dd5d1b6cfde462708500d03a354d0421feab": {
+  "char": "采",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.958",
+  "kai_xref": 7841
+ },
+ "780c18e024f4b3f6dca3addf5719ead816d33113": {
+  "char": "者",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.968",
+  "kai_xref": 7842
+ },
+ "b9f5f05e5f5f6eccb6d583b6b79b684f71057e23": {
+  "char": "直",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.965",
+  "kai_xref": 7843
+ },
+ "0a62a5209afba721f41e7fea2cb6114a7fe476f6": {
+  "char": "的",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.969",
+  "kai_xref": 7844
+ },
+ "73ac2f38d7a967f59b311ea15c71733ef2e562e8": {
+  "char": "爭",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.969",
+  "kai_xref": 7845
+ },
+ "de819aa57e312e4cab49e646ee03a4843f4b015c": {
+  "char": "法",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.961",
+  "kai_xref": 7846
+ },
+ "e64ec3158fffbe67a8a9561ea223f50023d37c23": {
+  "char": "注",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.976",
+  "kai_xref": 7847
+ },
+ "e903b0efa56b325c3f5a0ce9a2adaea38750ae53": {
+  "char": "於",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.971",
+  "kai_xref": 7848
+ },
+ "dbb9c5ecf0c18a55bd86180d1ea8ab587515a0ac": {
+  "char": "或",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.966",
+  "kai_xref": 7849
+ },
+ "180cc7ac314c041c0a3966a0797c1c264936f65e": {
+  "char": "底",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.97",
+  "kai_xref": 7850
+ },
+ "bd54256f0cd463270af54680212f019d81d513a8": {
+  "char": "妻",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.957",
+  "kai_xref": 7851
+ },
+ "09ca3fe09914a5aaf6d7b589b786c2f231fe6323": {
+  "char": "夜",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.978",
+  "kai_xref": 7852
+ },
+ "0a906d3f0ca72c9f444134bebc9d5bfc153333c7": {
+  "char": "和",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.961",
+  "kai_xref": 7853
+ },
+ "1daad009c5eaefc4cde338aae6bdf549796d95b3": {
+  "char": "典",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.974",
+  "kai_xref": 7854
+ },
+ "28447ae44b389ebaf18444b5978c875933918cf4": {
+  "char": "具",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.969",
+  "kai_xref": 7855
+ },
+ "dff250c3d1c0844f7db173af1ed3681ab3cb2f2e": {
+  "char": "使",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.967",
+  "kai_xref": 7856
+ },
+ "6c829a801278b2e7d70869df855e933b05ad71c9": {
+  "char": "那",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.96",
+  "kai_xref": 7857
+ },
+ "4dcbc9afba7cb993df59ee41ae92a988c4a5f5f0": {
+  "char": "見",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.967",
+  "kai_xref": 7858
+ },
+ "ecb32ec1e9236ac018e7951042bb3d407358c369": {
+  "char": "體",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.957",
+  "kai_xref": 7859
+ },
+ "72dab3ac97c0ecfa9f27db26ab150f52e71ac587": {
+  "char": "變",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.945",
+  "kai_xref": 7860
+ },
+ "ad0152cc4b5efc378218df93f90eda1f9597bb8b": {
+  "char": "讀",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.96",
+  "kai_xref": 7861
+ },
+ "2a9b18000470dc968485d44fa6ccd7b87557ebd4": {
+  "char": "竇",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.956",
+  "kai_xref": 7892
+ },
+ "ccc2db68df61670437c4baf1d56fa20058ea2b40": {
+  "char": "關",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.958",
+  "kai_xref": 7893
+ },
+ "4d01bb7699fc4ed3496bd315b0e48212bcfe1651": {
+  "char": "寫",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.96",
+  "kai_xref": 7971
+ },
+ "5f57ec0040bc6cd46cd097dcecc4d0264ab68533": {
+  "char": "雋",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.951",
+  "kai_xref": 8039
+ },
+ "55f86713c5c8aec2c6fa63cfc79e250f2614e7f7": {
+  "char": "鉤",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.946",
+  "kai_xref": 8040
+ },
+ "5c8e36e14fc641ec77fff2a5d9a2967baa1bdb93": {
+  "char": "置",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.962",
+  "kai_xref": 8041
+ },
+ "1e8bb686bd025990a978bcc0c33ddaff51752b5a": {
+  "char": "帶",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.938",
+  "kai_xref": 8042
+ },
+ "bcb727500cc657cdfc702c668ef1577c105a523d": {
+  "char": "鬲",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.962",
+  "kai_xref": 8043
+ },
+ "33b76dda6aab47038fd033a3084e9369689b3a28": {
+  "char": "與",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.969",
+  "kai_xref": 8051
+ },
+ "e20dec1f484f9cb45289c16c1a9687bdfc019dc7": {
+  "char": "撇",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.932",
+  "kai_xref": 8052
+ },
+ "3d9ff4aa80c4d774f4a1d5bf3960c317123b7e77": {
+  "char": "頭",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.965",
+  "kai_xref": 8053
+ },
+ "14f7eb571015a8918ac849647d89d9c6aa52bea4": {
+  "char": "横",
+  "source": "DFKaiShu-W5 (DFFN_K5.ttc) at 75 px/em, IoU 0.712",
+  "kai_xref": 8054
+ },
+ "3487cddc36bb3ad176cbbce4478be07c9f6c82f6": {
+  "char": "序",
+  "source": "MingLiU 3.21 at 75 px/em, IoU 0.664; next 痊 0.393; low confidence: bold heading face, matched at regular weight",
+  "xref": 8889
+ },
+ "03cc6fa40e520cae90b971b6474478391220fcb0": {
+  "char": "號",
+  "source": "MingLiU 3.21 at 75 px/em, IoU 0.636; next 虢 0.463; low confidence: bold heading face, matched at regular weight",
+  "xref": 8888
+ },
+ "469b8a691b8651b12d4726d030c59def3af566dd": {
+  "char": "部",
+  "source": "MingLiU 3.21 at 75 px/em, IoU 0.567; next 鄀 0.477; low confidence: bold heading face, matched at regular weight",
+  "xref": 8887
+ },
+ "e5f29b075ad0178250a2781bb8aa99d9b210fd69": {
+  "char": "例",
+  "source": "MingLiU 3.21 at 75 px/em, IoU 0.661; next 洌 0.503; low confidence: bold heading face, matched at regular weight",
+  "xref": 8885
+ },
+ "a0c33f66464ff92bf8cc277e30568dc4b06d3bcb": {
+  "char": "件",
+  "source": "MingLiU 3.21 at 75 px/em, IoU 0.658; next 仵 0.504; low confidence: bold heading face, matched at regular weight",
+  "xref": 8886
+ },
+ "f1368d73f2ea48314beac7387a85147a6eb3067f": {
+  "char": "筆",
+  "source": "MingLiU 3.21 at 75 px/em, IoU 0.54; next 篳 0.466; low confidence: bold heading face, matched at regular weight",
+  "xref": 8884
+ },
+ "865122f8f83f7b9bee817671dc8b577b4b0e830b": {
+  "char": "畫",
+  "source": "MingLiU 3.21 at 75 px/em, IoU 0.68; next 晝 0.58; low confidence: bold heading face, matched at regular weight",
+  "xref": 8883
+ },
+ "3a74cb4f6f0c40522f0a0f934d40b94e5195ffcd": {
+  "char": "數",
+  "source": "MingLiU 3.21 at 75 px/em, IoU 0.648; next ■ 0.49; low confidence: bold heading face, matched at regular weight",
+  "xref": 8882
+ },
+ "62b1369e03808d495fe88afee920da22e4b6e73a": {
+  "char": "附",
+  "source": "MingLiU 3.21 at 75 px/em, IoU 0.671; next 胕 0.535; low confidence: bold heading face, matched at regular weight",
+  "xref": 8881
+ },
+ "a91024b5c1ed92a572d0ad4fb633be8a999d0c1c": {
+  "char": "註",
+  "source": "MingLiU 3.21 at 75 px/em, IoU 0.579; next 訌 0.441; low confidence: bold heading face, matched at regular weight",
+  "xref": 8880
+ },
+ "081bf7d32dcc109fd9cdeb9314306c17c6a35a76": {
+  "char": "G",
+  "source": "DFKaiShu-W5 at 75 px/em, IoU 0.603; next G 0.584; low confidence: bold heading face, matched at regular weight; corrected to the runner-up G: the same header reads GB組/序號 on p. 14",
+  "xref": 8981
+ },
+ "111253f0d4bbbbb1ae0617812c73a347fa3d3e5e": {
+  "char": "B",
+  "source": "DFKaiShu-W5 at 75 px/em, IoU 0.694; next P 0.633; low confidence: bold heading face, matched at regular weight",
+  "xref": 8982
+ },
+ "5b418e62f3b529acc4a7c28205d5e3d03efd067e": {
+  "char": "/",
+  "source": "DFKaiShu-W5 at 75 px/em, IoU 0.427; next / 0.413; low confidence: bold heading face, matched at regular weight",
+  "xref": 8879
+ },
+ "c4d3e9ce5f20e0ee0f43579fa8b7b113a3210ab0": {
+  "char": "組",
+  "source": "MingLiU 3.21 at 75 px/em, IoU 0.511; next 阻 0.471; low confidence: bold heading face, matched at regular weight; corrected to 組: the same header reads GB組/序號 on p. 14",
+  "xref": 8980
+ },
+ "0f76eeb74ebcbd6336978b5cb70ea4ad0de49bde": {
+  "char": "字",
+  "source": "MingLiU 3.21 at 75 px/em, IoU 0.641; next 芓 0.46; low confidence: bold heading face, matched at regular weight",
+  "xref": 8979
+ },
+ "72fbf9ad4ec94dda4fb77586ac80006be52e7053": {
+  "char": ".",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 1.0; next ‚ 0.577",
+  "xref": 198
+ },
+ "29c986bb5b3825ef242103e927c8c462e389ab73": {
+  "char": "/",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.994; next 7 0.6",
+  "xref": 199
+ },
+ "2bb37bef4d521b5541fb72c59a8fb0ef718f2276": {
+  "char": "1",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.998; next l 0.893",
+  "xref": 200
+ },
+ "d5a93ffa61a56e6d6f4376ca16c366f7cb27cd64": {
+  "char": "2",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.995; next 2 0.49",
+  "xref": 201
+ },
+ "ff5743a31d684af92baf040e2ee98e468f03e2a6": {
+  "char": ":",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.994; next ; 0.637",
+  "xref": 202
+ },
+ "c0c20e0438ade70b861475088b0e2f4c33fe2e91": {
+  "char": "a",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.99; next a 0.551",
+  "xref": 203
+ },
+ "b2639dc4374222de7e933e31fb2d6efab915f83e": {
+  "char": "c",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.983; next ¢ 0.702",
+  "xref": 204
+ },
+ "7f582e2319f42cca2fd8c2ddfc773d40db3e7f90": {
+  "char": "d",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.99; next d 0.768",
+  "xref": 205
+ },
+ "851e08a4021e4bbd99b22e6cd42ffb4029c880e8": {
+  "char": "e",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.986; next c 0.69",
+  "xref": 206
+ },
+ "bb3df5dad1b96252484c5acce2f1662eedb08fb5": {
+  "char": "f",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.996; next f 0.655",
+  "xref": 207
+ },
+ "685bbaef91be3308cd895278a140333af35d9b5e": {
+  "char": "g",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.992; next g 0.608",
+  "xref": 208
+ },
+ "e1362208f4797ced221ee06054a0d0ccaf727b7f": {
+  "char": "h",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.996; next h 0.78",
+  "xref": 209
+ },
+ "0cca905152c5ca583ec759e65ba2ef7a67f01f3f": {
+  "char": "i",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.988; next l 0.69",
+  "xref": 210
+ },
+ "d0e3848fcb4b997ed7b469a5a6f88ccdaa84ce1f": {
+  "char": "k",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.996; next k 0.591",
+  "xref": 211
+ },
+ "93b7e5b875d6e1434fb8542f0c951041b9d12840": {
+  "char": "l",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.995; next 1 0.886",
+  "xref": 212
+ },
+ "90a0f7ef5138759aa817266998def4007af988f8": {
+  "char": "m",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.994; next m 0.681",
+  "xref": 213
+ },
+ "052d49e9528a6f36c376ac1262b90140b8d02c95": {
+  "char": "n",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.995; next h 0.69",
+  "xref": 214
+ },
+ "41f13bd27132d85f80cc9644cd9f67ba3b4df423": {
+  "char": "o",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.988; next o 0.791",
+  "xref": 215
+ },
+ "ff330caceddaa84fec08bb0787983b8372b7944b": {
+  "char": "p",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.994; next p 0.798",
+  "xref": 216
+ },
+ "9b77d4ee9f3d159801d60b3274759f1ad858dfb2": {
+  "char": "r",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.989; next r 0.8",
+  "xref": 217
+ },
+ "1c96c99947d384a28b0b860e0ff8dd8f827ca273": {
+  "char": "s",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.98; next s 0.567",
+  "xref": 218
+ },
+ "4e5fc963c7636234a92afd12e1dedff52cbcffec": {
+  "char": "t",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.995; next t 0.767",
+  "xref": 219
+ },
+ "5e4b98cc4f782a815b022e3b68f2078b66cf5f7e": {
+  "char": "u",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.99; next u 0.689",
+  "xref": 220
+ },
+ "19159130e7f5709aefbbbb363feda87ca8f2baea": {
+  "char": "v",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.987; next v 0.8",
+  "xref": 221
+ },
+ "85119d893e2de50b7c31a6b76a702d888295f1d0": {
+  "char": "w",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.991; next w 0.448",
+  "xref": 222
+ },
+ "213c7677c855e7c195a5469d20e6923fbb5239a2": {
+  "char": "y",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.996; next v 0.67",
+  "xref": 223
+ },
+ "30943501d29446b798b6e0216c134d28629ca9e4": {
+  "char": ".",
+  "source": "Times New Roman at 92 px/em, IoU 0.951; next . 0.774",
+  "xref": 229
+ },
+ "d5c478df7cae812174dc9d1622ea9263e5ec5674": {
+  "char": "/",
+  "source": "Times New Roman at 92 px/em, IoU 0.625; next / 0.411; low confidence: bold heading face, matched at regular weight",
+  "xref": 230
+ },
+ "e0042a1ebfd866d04a3cc0c16bf2214c34fff6ea": {
+  "char": "1",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.995; next l 0.895",
+  "xref": 231
+ },
+ "aeaf54f6f02a24dbc3dbc525a4e8299f3b8ccf52": {
+  "char": "2",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.903; next 2 0.489",
+  "xref": 232
+ },
+ "9345ce383bbc4a5728d259d27c9669f31033fe46": {
+  "char": ":",
+  "source": "Times New Roman at 92 px/em, IoU 0.606; next . 0.481; low confidence: bold heading face, matched at regular weight",
+  "xref": 233
+ },
+ "26ba3a72622696ac7df375168fa0a73cd90dfcd2": {
+  "char": "_",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.977; next _ 0.732",
+  "xref": 234
+ },
+ "657d3676326500cb2cdb270406edd75d8443ce38": {
+  "char": "a",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.924; next a 0.568",
+  "xref": 235
+ },
+ "c37ffd6f7a85810b59d07cdfb664ef0ae0e47f12": {
+  "char": "c",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.881; next ¢ 0.736",
+  "xref": 236
+ },
+ "899ad5633761687dc66836f09bc3735278e61d56": {
+  "char": "d",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.989; next d 0.766",
+  "xref": 237
+ },
+ "ac7dc678457f561667ea06e9bc7439a37033700c": {
+  "char": "e",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.866; next c 0.703",
+  "xref": 238
+ },
+ "f8963f7dc01fe2240ee70385c9ae7007f7800974": {
+  "char": "g",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.854; next g 0.609",
+  "xref": 239
+ },
+ "d060a6c501d4ea0c4c8b94faab088bcf5731d1e2": {
+  "char": "h",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.997; next h 0.779",
+  "xref": 240
+ },
+ "d842c446826370e7f983e818ca1b558738e86f56": {
+  "char": "i",
+  "source": "Times New Roman at 92 px/em, IoU 0.615; next r 0.58; low confidence: bold heading face, matched at regular weight",
+  "xref": 241
+ },
+ "118c3838be154025b85aca2cb3146a097500d0f7": {
+  "char": "k",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.99; next k 0.587",
+  "xref": 242
+ },
+ "533dc466f055311caa8c0587e536c76ad03281d7": {
+  "char": "m",
+  "source": "Times New Roman at 92 px/em, IoU 0.565; next n 0.543; low confidence: bold heading face, matched at regular weight",
+  "xref": 244
+ },
+ "4ffa09883a35a965a9254ddf970d95f6434dbf90": {
+  "char": "n",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.992; next h 0.692",
+  "xref": 245
+ },
+ "0cfb1c83b497000153074dd6ac8cf2c7ef86348f": {
+  "char": "o",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.895; next o 0.764",
+  "xref": 246
+ },
+ "3fbe0dec9e5e37572dc166468405b082106379ef": {
+  "char": "p",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.962; next p 0.777",
+  "xref": 247
+ },
+ "0df0c1da116ace3ac13adf7bcc4433d00fcb82a9": {
+  "char": "r",
+  "source": "DFKaiShu-W5 at 92 px/em, IoU 0.775; next r 0.592; low confidence: bold heading face, matched at regular weight",
+  "xref": 248
+ },
+ "855e719acfdbd4cdc13b8d87ac8a177fd91b1e97": {
+  "char": "s",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.963; next s 0.556",
+  "xref": 249
+ },
+ "3fc45126f17af3a24932208a69fcf6ea65ab80a6": {
+  "char": "u",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.842; next u 0.731",
+  "xref": 251
+ },
+ "96766b125999d5b76f0b6213e2dc917c710b069a": {
+  "char": "v",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.825; next v 0.751",
+  "xref": 252
+ },
+ "9045bf743e9e2870d2816f3c21e112399b1e32e7": {
+  "char": "w",
+  "source": "Times New Roman at 92 px/em, IoU 0.562; next v 0.448; low confidence: bold heading face, matched at regular weight",
+  "xref": 253
+ },
+ "a94ee819fe529819fc3eeffa9ad4d8bb890358ae": {
+  "char": "序",
+  "source": "DFKaiShu-W5 at 92 px/em, IoU 0.56; next 庢 0.442; low confidence: bold heading face, matched at regular weight",
+  "xref": 7696
+ },
+ "2a3c79a9490679603d4db7b8a82654d54ac5db17": {
+  "char": "字",
+  "source": "DFKaiShu-W5 at 92 px/em, IoU 0.642; next 宇 0.552; low confidence: bold heading face, matched at regular weight",
+  "xref": 7697
+ },
+ "2c4e4b3a5eac978a11cbf8476be5cb6f6aa54eca": {
+  "char": "號",
+  "source": "DFKaiShu-W5 at 92 px/em, IoU 0.674; next 虓 0.525; low confidence: bold heading face, matched at regular weight",
+  "xref": 7695
+ },
+ "8728bc5ca62f1bd39d2864120c789804ed465d49": {
+  "char": "部",
+  "source": "DFKaiShu-W5 at 92 px/em, IoU 0.516; next 部 0.515; low confidence: bold heading face, matched at regular weight; corrected to the runner-up 部: the same header reads 部件 on p. 60",
+  "xref": 7694
+ },
+ "fbc165e74f65305de390cab94a9ff0d615145931": {
+  "char": "件",
+  "source": "DFKaiShu-W5 at 92 px/em, IoU 0.676; next 仲 0.561; low confidence: bold heading face, matched at regular weight",
+  "xref": 7693
+ },
+ "7d1c5adad32f4a6818a373ffa9baeb4d114bfa17": {
+  "char": "註",
+  "source": "DFKaiShu-W5 at 92 px/em, IoU 0.523; next 狌 0.445; low confidence: bold heading face, matched at regular weight",
+  "xref": 7690
+ },
+ "496e1db7a78774c6e9ed71c2fe67afc260c34c7d": {
+  "char": "筆",
+  "source": "DFKaiShu-W5 at 92 px/em, IoU 0.696; next 筸 0.46; low confidence: bold heading face, matched at regular weight",
+  "xref": 7691
+ },
+ "bd2bfbb224016292e3076302d2ed11a7f694b91d": {
+  "char": "畫",
+  "source": "DFKaiShu-W5 at 92 px/em, IoU 0.741; next 晝 0.69; low confidence: bold heading face, matched at regular weight",
+  "xref": 7692
+ },
+ "d6a16d4f12c6286060b062c6730cb89fc34e3400": {
+  "char": "數",
+  "source": "DFKaiShu-W5 at 92 px/em, IoU 0.634; next ■ 0.49; low confidence: bold heading face, matched at regular weight",
+  "xref": 7689
+ },
+ "88b170053c3ef49e7a63930c47b5e57937f79189": {
+  "char": "附",
+  "source": "DFKaiShu-W5 at 92 px/em, IoU 0.548; next 蚹 0.514; low confidence: bold heading face, matched at regular weight",
+  "xref": 7688
+ },
+ "e0e52c22a31324b02dd8dfa72b8d8bd3b8ca5e5b": {
+  "char": "B",
+  "source": "Times New Roman at 92 px/em, IoU 0.81; next Ð 0.562",
+  "xref": 7784
+ },
+ "600c2eccc50fa9f4d449f70602b688873f97e5f4": {
+  "char": "/",
+  "source": "MingLiU 3.21 at 92 px/em, IoU 0.623; next / 0.552; low confidence: bold heading face, matched at regular weight",
+  "xref": 7785
+ },
+ "98ede3ed052a45d66dc7d3ac28c8644d66720613": {
+  "char": "G",
+  "source": "Times New Roman at 92 px/em, IoU 0.648; next O 0.61; low confidence: bold heading face, matched at regular weight",
+  "xref": 7783
+ },
+ "2c1c05f976976ce1170512f52aada8d4c45075b5": {
+  "char": "組",
+  "source": "DFKaiShu-W5 at 92 px/em, IoU 0.697; next 祖 0.519; low confidence: bold heading face, matched at regular weight",
+  "xref": 7782
+ },
+ "e3e64c816376420d6f6a8e40b511e1e9e7ed4cdd": {
+  "char": "例",
+  "source": "DFKaiShu-W5 at 92 px/em, IoU 0.628; next 洌 0.526; low confidence: bold heading face, matched at regular weight",
+  "xref": 7781
+ },
+ "95172a087c58773510320d0a6f7e4458708f098d": {
+  "char": "召",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 百 0.394",
+  "xref": 6669
+ },
+ "7240dedb484c3a56b2a4164902d55c86a08ab8cf": {
+  "char": "去",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 失 0.459",
+  "xref": 6670
+ },
+ "079d7a329b91492cfd3dbe4af3cf3548f698f145": {
+  "char": "包",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 也 0.399",
+  "xref": 6671
+ },
+ "4132862a64bbaeffb106e375634ce47606a59fba": {
+  "char": "加",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 知 0.428",
+  "xref": 6672
+ },
+ "c001040125ba6b205305bde3437611fc7f78eef0": {
+  "char": "出",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 土 0.396",
+  "xref": 6673
+ },
+ "d7ce4657bd1ee526b2fd6836833f6980f7819388": {
+  "char": "九",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 丸 0.502",
+  "xref": 6802
+ },
+ "81bade209ebbb47e21849f99315f59a3708c31a6": {
+  "char": "一",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next — 0.847",
+  "xref": 6803
+ },
+ "ed92c15b987ea02d6cf80d5bb0630ff3eaa36c4d": {
+  "char": "主",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.999; next 工 0.609",
+  "xref": 6676
+ },
+ "7b6d8b8c911941c668c173a9fc5f331700ef6465": {
+  "char": "月",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.999; next 幵 0.466",
+  "xref": 6677
+ },
+ "dbaf80bf241c7df71e3d4d6fb273467c0cbcca3d": {
+  "char": "日",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.999; next 石 0.434",
+  "xref": 6678
+ },
+ "a5f3fc87383e5da23e21ffc70f6d344e2d6aec37": {
+  "char": "方",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 芀 0.496",
+  "xref": 6679
+ },
+ "25a29041bf1b061f5dcdbff1d752e2dfbcebeb6b": {
+  "char": "文",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 爻 0.405",
+  "xref": 6680
+ },
+ "a42265f5b9f5201d0ae5d6d323233bdafd41eb74": {
+  "char": "戶",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 用 0.397",
+  "xref": 6681
+ },
+ "f84d3c98bd121e459057fa2648ae79a0b6ec5576": {
+  "char": "心",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 必 0.403",
+  "xref": 6682
+ },
+ "84f0a563c8b05f538d814785e2d69a033e4edadd": {
+  "char": "引",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 弔 0.375",
+  "xref": 6683
+ },
+ "2558fd2db46d305ba90f532dee09ef1045a7f623": {
+  "char": "少",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.991; next Ф 0.308",
+  "xref": 6684
+ },
+ "236166f16e1e12d5d79212b8505ab9f4ced8f348": {
+  "char": "及",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 晨 0.356",
+  "xref": 6685
+ },
+ "242c60736450d549d98363c123aa9c8e3d3a9485": {
+  "char": "化",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 朼 0.462",
+  "xref": 6686
+ },
+ "7aff6afaaaf3e1a1a7b99c0ceb1ea4ba88288879": {
+  "char": "分",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.988; next 公 0.367",
+  "xref": 6687
+ },
+ "2e2112b805217316acfca125b32a53bbd2ec1c5d": {
+  "char": "公",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.99; next 分 0.367",
+  "xref": 6688
+ },
+ "2cc5c897188fd0f1b2b0a6f12b00e17a7933991b": {
+  "char": "內",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 禸 0.601",
+  "xref": 6689
+ },
+ "9d8a0ad03e51b340bbd6469be2bf7c83bcd77c5d": {
+  "char": "仁",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 仨 0.694",
+  "xref": 6690
+ },
+ "de2562ac5cd6d1245a3a7a44b8624f592c0c5fcf": {
+  "char": "中",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.999; next 巾 0.593",
+  "xref": 6691
+ },
+ "1c8a33fb90de5ebb36915ec91c6b3a5bf09f4180": {
+  "char": "不",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 下 0.585",
+  "xref": 6692
+ },
+ "7217b4d5cd49178fcdae5ba0841db7ec9ba4a455": {
+  "char": "已",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.99; next 己 0.724",
+  "xref": 6693
+ },
+ "ab48f00a6c2a32cda593527a6d138f5326e16bc2": {
+  "char": "工",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.999; next 主 0.609",
+  "xref": 6694
+ },
+ "1ee38be0087412e2918a467ed1718aa67f5290fa": {
+  "char": "小",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 〡 0.435",
+  "xref": 6695
+ },
+ "412a03a309379ee69fb5eb3e5889c0d797cbaa5e": {
+  "char": "子",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 十 0.533",
+  "xref": 6696
+ },
+ "bbc5f75cae063c5017adc084b169b732a3bcddcf": {
+  "char": "女",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.99; next 架 0.319",
+  "xref": 6697
+ },
+ "a69c2ab2d5edcf22720b2a7511153f3f6aa4b5ed": {
+  "char": "大",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.991; next 太 0.715",
+  "xref": 6698
+ },
+ "c192f17344f9fc7c950a51c2ab9914e159f7c514": {
+  "char": "士",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 土 0.667",
+  "xref": 6699
+ },
+ "0d51dfb88ac8e13e0dfb2c3127e8c8211cfd28cc": {
+  "char": "也",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 乜 0.617",
+  "xref": 6700
+ },
+ "31f0598a5367323ff7b018c413ea877bd606ade0": {
+  "char": "下",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 丁 0.679",
+  "xref": 6701
+ },
+ "519d370a8450b234944548ae6abd9acfa4456894": {
+  "char": "十",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 干 0.686",
+  "xref": 6702
+ },
+ "c9aa246363cc736c5c5a03548e3f6b5998d892d5": {
+  "char": "力",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.99; next 刃 0.491",
+  "xref": 6703
+ },
+ "5768fae1af6b2bdc7d5aea0ea925d494d86dfe9c": {
+  "char": "入",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.99; next 人 0.52",
+  "xref": 6704
+ },
+ "3a156c3d6991dd57d3de756f53266a4d11a6a142": {
+  "char": "人",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.986; next 大 0.649",
+  "xref": 6705
+ },
+ "164bdc4d258274739af8fd0b5c8ad8a7875d2527": {
+  "char": "二",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 〨 0.324",
+  "xref": 6706
+ },
+ "15fca100803613d9c76f67f9268f0e1e47cff79e": {
+  "char": "了",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 丁 0.617",
+  "xref": 6707
+ },
+ "d9386451577227267a8c789323f498848ab5ab96": {
+  "char": "以",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 苡 0.374",
+  "xref": 6675
+ },
+ "1e1b09d9dbe24284c1c0dd19a0ad11213741e538": {
+  "char": "充",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 宄 0.405",
+  "xref": 6674
+ },
+ "30781bd97b5173c43b3ee413e10cb6c679c32a85": {
+  "char": "漢",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 嫨 0.552",
+  "xref": 6656
+ },
+ "d58cd97d9c1f57b936e333f8b0ea217ace058193": {
+  "char": "構",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 搆 0.73",
+  "xref": 6657
+ },
+ "009c1072666e1a391d4bcdcb0c32b2159967a668": {
+  "char": "慣",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 摜 0.66",
+  "xref": 6658
+ },
+ "ba2cfe7ce5d8c2ff49763729b9ba4eec169c0ef1": {
+  "char": "對",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 附 0.352",
+  "xref": 6659
+ },
+ "50036341f4d776b9b45a4ecd061545de5d65fc29": {
+  "char": "實",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 寶 0.567",
+  "xref": 6660
+ },
+ "8dd0796c69fc65ae4fbd263a59ab7ef065e8679a": {
+  "char": "嘉",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 喜 0.383",
+  "xref": 6661
+ },
+ "0cd6972101aedc704e9de4f3d12de4abc93b534f": {
+  "char": "劃",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 劇 0.44",
+  "xref": 6662
+ },
+ "aaf0e4945bdb2296c9ea351ca8c125d2a21c86e9": {
+  "char": "鼎",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 鼐 0.398",
+  "xref": 6663
+ },
+ "f94f705d950fec4907a042db5dd2a562d1f16638": {
+  "char": "零",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 雱 0.472",
+  "xref": 6664
+ },
+ "621d022f2ae3319dd35ab53186c0c8e5a53fe6ca": {
+  "char": "電",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 需 0.481",
+  "xref": 6665
+ },
+ "acef48caf446313403d6952d23676c8d5590af33": {
+  "char": "鄒",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 鄙 0.46",
+  "xref": 6666
+ },
+ "824cc9f0d082d807b4fa0b6828b49fbf6871e16a": {
+  "char": "遍",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 道 0.461",
+  "xref": 6667
+ },
+ "e612fe68d2e8bec20879110de9fdaf81002658e3": {
+  "char": "過",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 週 0.528",
+  "xref": 6668
+ },
+ "f13fc53bbff2a7ff179afc6b47d9f809fd08611f": {
+  "char": "資",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 貲 0.48",
+  "xref": 6643
+ },
+ "c25fa26517e4efe1a24d318ce958b6ad057e0102": {
+  "char": "詳",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 訐 0.499",
+  "xref": 6644
+ },
+ "fcc9dbf829e755ac7e21a1e23e5dbf472affd1fd": {
+  "char": "補",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 蜅 0.657",
+  "xref": 6645
+ },
+ "5cc46e1ae2e147418c682da703cea2da31119362": {
+  "char": "葛",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 菖 0.436",
+  "xref": 6646
+ },
+ "52ff98f45750790926233b6f5903efbc92172640": {
+  "char": "腦",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 肭 0.482",
+  "xref": 6647
+ },
+ "3e305fb2886e49d421209ecc6b4e35ae893c5eed": {
+  "char": "群",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 牂 0.46",
+  "xref": 6648
+ },
+ "92bedb2a9b96f5d926cfeab25d221d4809f9af22": {
+  "char": "署",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 奢 0.448",
+  "xref": 6649
+ },
+ "6e31c733eb69493045153fc1df039f65a1bd2e44": {
+  "char": "照",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 煦 0.404",
+  "xref": 6650
+ },
+ "f4a179b359d07ac1e31a5cee21d7a8b0a4bc6225": {
+  "char": "準",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 瑭 0.38",
+  "xref": 6651
+ },
+ "894a8d4d23822dad2dded5693d039a2b22404db9": {
+  "char": "楷",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 揩 0.737",
+  "xref": 6652
+ },
+ "73235ed84714cc95c80226d9ac186bdf57d12be1": {
+  "char": "業",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.991; next 棄 0.447",
+  "xref": 6653
+ },
+ "36d8fc1a15c1d569b88b638b16c20de814ff4578": {
+  "char": "會",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 萻 0.424",
+  "xref": 6654
+ },
+ "b1930355077f43ddd4256fd5efd37a75d4b9fe9b": {
+  "char": "新",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 斮 0.417",
+  "xref": 6655
+ },
+ "22c49e2251fb01050849a32b719b4ed2593a55bf": {
+  "char": "」",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 1.0; next 」 0.798",
+  "xref": 6625
+ },
+ "e5e184aef1a033c2a9506840333c6479a22d2a77": {
+  "char": "「",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 「 0.705",
+  "xref": 6626
+ },
+ "60faf5cf9d21d1f2ec481696177f939a0599b1da": {
+  "char": "》",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.999; next 》 0.769",
+  "xref": 6627
+ },
+ "a9f564943d1a9e1cf77ef8b49c664d52e0ce141a": {
+  "char": "《",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 1.0; next 《 0.83",
+  "xref": 6628
+ },
+ "5aedb100e624e1b319026498dc786cb0839e9342": {
+  "char": "）",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.982; next ） 0.437",
+  "xref": 6629
+ },
+ "9de0507135570ef397eb4160b8a8a752d03834ee": {
+  "char": "（",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.98; next （ 0.462",
+  "xref": 6630
+ },
+ "fcc470e14143b2615e65409d255dceb2bd6c6e34": {
+  "char": "—",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 1.0; next — 0.959",
+  "xref": 6631
+ },
+ "e49b9b5a95e2b8b50e2a5414e757b61a6e6e9322": {
+  "char": "：",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next ︰ 0.992",
+  "xref": 6632
+ },
+ "9c24b47f8726ada0e00527c3c7ae25724d8a0384": {
+  "char": "；",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next ： 0.8",
+  "xref": 6633
+ },
+ "3e3472d292abbd39c97779efb2b3263a4e872895": {
+  "char": "。",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.963; next 。 0.75",
+  "xref": 6634
+ },
+ "1a125d57a654589bff9cd96ef96305edb481916d": {
+  "char": "、",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 、 0.632",
+  "xref": 6635
+ },
+ "733f62e68360c30e0fe7364ff1a6a10bad89ba5a": {
+  "char": "，",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.99; next ， 0.76",
+  "xref": 6636
+ },
+ "2e260ff3ff10d80406fb0aa2bdb463c3050dde7d": {
+  "char": "x",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.868; next x 0.551",
+  "xref": 6637
+ },
+ "eaffc4c4708f66d84c0bd3a49d23a317d4e84703": {
+  "char": "v",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.847; next v 0.728",
+  "xref": 6638
+ },
+ "04eff4906f8e1dd1d0c67035cb075bd92922f4dc": {
+  "char": "t",
+  "source": "Times New Roman at 108 px/em, IoU 0.658; next r 0.506; low confidence: bold heading face, matched at regular weight",
+  "xref": 6639
+ },
+ "97ee2309c15ffa6e8d80ad9cde26522176fe37a1": {
+  "char": "s",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.966; next s 0.562",
+  "xref": 6640
+ },
+ "b89462c7b2349f1d24494461a92092be61de5b23": {
+  "char": "o",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.937; next o 0.761",
+  "xref": 6641
+ },
+ "9290951e947a5952208d5e8b3cde48b2459596d7": {
+  "char": "n",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.872; next h 0.702",
+  "xref": 6642
+ },
+ "0d40e6c3061729e7937660795354f3d233c077b1": {
+  "char": "註",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 誣 0.543",
+  "xref": 6624
+ },
+ "da797df50f71c02c924a9aab7669aefed0275c2a": {
+  "char": "意",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 童 0.542",
+  "xref": 6614
+ },
+ "df6e341651943d60e2a9c5bece957d2dfbb9c650": {
+  "char": "勤",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 斳 0.511",
+  "xref": 6615
+ },
+ "a2a3b30aa55add508ec4b01962ed68cd90bbbe6a": {
+  "char": "僅",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 槿 0.557",
+  "xref": 6616
+ },
+ "4d7137143ff485f7892e72c4cdbea37db08538ac": {
+  "char": "項",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 煩 0.574",
+  "xref": 6617
+ },
+ "1bcafb65f03fb827669aa9c8b417342396c5cb78": {
+  "char": "集",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 桌 0.611",
+  "xref": 6618
+ },
+ "2d9b44332b7f425bc1e7823f8ccdc2dfc94e3a14": {
+  "char": "開",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 閒 0.631",
+  "xref": 6619
+ },
+ "7aa413f10c001711a07629a11ff03648f549565e": {
+  "char": "進",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 追 0.497",
+  "xref": 6620
+ },
+ "a1fda968dcbcc61914df0c49dc1f361b2ae8b2ff": {
+  "char": "超",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 趏 0.495",
+  "xref": 6621
+ },
+ "a8282f4a475b5462f108f4ac7b6fcd19827e2d56": {
+  "char": "越",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 趌 0.562",
+  "xref": 6622
+ },
+ "4c12aec0897a09b90568b7caea24951d9ed3ebc8": {
+  "char": "貴",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 責 0.618",
+  "xref": 6623
+ },
+ "086c1d473535c8977619567059971e0b69f9436e": {
+  "char": "參",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.987; next 滲 0.34",
+  "xref": 6600
+ },
+ "3e9e0947eed615523c00c8d4a9786ee8fe797424": {
+  "char": "區",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 囁 0.452",
+  "xref": 6601
+ },
+ "a300b786f821b729349ac93be622051665386db3": {
+  "char": "偉",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 湋 0.625",
+  "xref": 6602
+ },
+ "62ded4d264981830a5ad8807bd4de854649749e5": {
+  "char": "除",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 硢 0.486",
+  "xref": 6603
+ },
+ "c8d129f548f27ee0f42fbcf168f99180de826519": {
+  "char": "配",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 酪 0.5",
+  "xref": 6604
+ },
+ "396cfef7a3929ec727c3f2938235460b4ba14b11": {
+  "char": "郝",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 邿 0.491",
+  "xref": 6605
+ },
+ "1861c25cc37502d1c4e478769123f321881357dc": {
+  "char": "退",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 返 0.484",
+  "xref": 6606
+ },
+ "668f82364185ab72fa1f89eaac3bae687fcb4194": {
+  "char": "訊",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 汛 0.493",
+  "xref": 6607
+ },
+ "80ce1285a84d37fba36491f80cc682d282525922": {
+  "char": "衷",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 哀 0.565",
+  "xref": 6608
+ },
+ "a6a26bdad5601feff31ead063078f4c2647486f3": {
+  "char": "能",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 龍 0.404",
+  "xref": 6609
+ },
+ "f8abca191220b586daaa446cbbed4b567aeb2322": {
+  "char": "納",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 絹 0.586",
+  "xref": 6610
+ },
+ "44d4f264c333e064879f43d4f444da48f6e4b8f9": {
+  "char": "站",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 呫 0.448",
+  "xref": 6611
+ },
+ "b3d0813b8243a9059efe1e13ecc269f68fec0914": {
+  "char": "真",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 菖 0.458",
+  "xref": 6612
+ },
+ "59d8165ffdfc5b56c1b95120ca831d61fbcecaab": {
+  "char": "珮",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 堸 0.544",
+  "xref": 6613
+ },
+ "18233779f48d646b40ad2a70a7c90b6144d54b04": {
+  "char": "商",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 茼 0.544",
+  "xref": 6801
+ },
+ "147b58c785631aa75e0b7a88ddf5978f1b6d26ed": {
+  "char": "增",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 璔 0.674",
+  "xref": 6790
+ },
+ "67fc4d13ef4bc91219421741a29d77e86561f5b0": {
+  "char": "儀",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 檥 0.469",
+  "xref": 6791
+ },
+ "a1624538a73992a213d09b18d0dfb5263588b2d4": {
+  "char": "齊",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 齋 0.454",
+  "xref": 6792
+ },
+ "da95c0a371126c9e3bcfc67be4e927f25ee3ce18": {
+  "char": "際",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 漈 0.562",
+  "xref": 6793
+ },
+ "aea6805188c61e7d4ce3412bd5c16b293e1ef713": {
+  "char": "銘",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.99; next 銠 0.461",
+  "xref": 6794
+ },
+ "d76360364405f3680e48d4bac33c504230657d6a": {
+  "char": "語",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 謂 0.492",
+  "xref": 6795
+ },
+ "037ada07ef8626fee4622b166500f26db254cc9d": {
+  "char": "製",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 裻 0.49",
+  "xref": 6796
+ },
+ "cf433d52f1c49359a64e6627a3930c80d256f164": {
+  "char": "蓀",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.99; next 菗 0.404",
+  "xref": 6797
+ },
+ "44d2e6dca9eeb3721b4cde7f9278be02bc37af91": {
+  "char": "綺",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 緁 0.486",
+  "xref": 6798
+ },
+ "98bbf1c260f24ad80f5fb8edaab1efb52c2e255c": {
+  "char": "網",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 綱 0.588",
+  "xref": 6799
+ },
+ "c048d4efc69098bfe586248756515f11b8ed07b1": {
+  "char": "種",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 偅 0.611",
+  "xref": 6800
+ },
+ "8e65930f3ded145bae61e68e720cb7356555fb39": {
+  "char": "兩",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 雨 0.535",
+  "xref": 6784
+ },
+ "bc9e3f16f28efeacb65489041800a65104681671": {
+  "char": "來",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 釆 0.42",
+  "xref": 6785
+ },
+ "4b1008e124c8e3bcda331cbb693c790c1c732d26": {
+  "char": "例",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 倒 0.553",
+  "xref": 6786
+ },
+ "45fd6b196c21245c69ba3e9490a5c4b017158122": {
+  "char": "供",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 洪 0.514",
+  "xref": 6787
+ },
+ "0c21fd685e5126c672556c967f973a1a7c48d3e5": {
+  "char": "使",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 便 0.55",
+  "xref": 6788
+ },
+ "9fcc8dd8326e4ba66e0a6ef34a0d40eaf6617f14": {
+  "char": "些",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 呰 0.416",
+  "xref": 6789
+ },
+ "c8054887cb98ef1785a62d9439b32c97c423510b": {
+  "char": "松",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.99; next 伀 0.601",
+  "xref": 6767
+ },
+ "56813193946248795f264cc74e7c9ceedff2a7df": {
+  "char": "果",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 畀 0.531",
+  "xref": 6768
+ },
+ "df5f238dc316cf5300839a82b91259d1b9c99f5f": {
+  "char": "明",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 叩 0.525",
+  "xref": 6769
+ },
+ "b556f37c914661da1f00e2edff3a373abbc87fba": {
+  "char": "於",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 旂 0.401",
+  "xref": 6770
+ },
+ "faa352bac7873ee49aca04b0b444f591c63b0570": {
+  "char": "放",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.991; next 收 0.468",
+  "xref": 6771
+ },
+ "4c6258780c8b4f3072b4ed95a8b669939df3b499": {
+  "char": "所",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 祈 0.453",
+  "xref": 6772
+ },
+ "9e2ae1ce88ef77efc5ae5e08b095b5782c52d14d": {
+  "char": "或",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.991; next 戍 0.511",
+  "xref": 6773
+ },
+ "da22df3c64386aad00f7cb0c9e3e7508ea2817e2": {
+  "char": "府",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 痽 0.436",
+  "xref": 6774
+ },
+ "eb5a054a413d4e85c87b871d8145570e6a706a30": {
+  "char": "定",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 元 0.442",
+  "xref": 6775
+ },
+ "a4888e4c6c744187b3fefb2e0992699364bee4ac": {
+  "char": "委",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 要 0.422",
+  "xref": 6776
+ },
+ "dc16a86d8eb9463a20621f8eb299930a9bc32f9b": {
+  "char": "坡",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 玻 0.501",
+  "xref": 6777
+ },
+ "d2f2b47c79bc70ff268f9e7456bf366a4c5d712d": {
+  "char": "和",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 朻 0.531",
+  "xref": 6778
+ },
+ "7881054c897b34bb5b2ed23593675b02d2833373": {
+  "char": "取",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 刵 0.448",
+  "xref": 6779
+ },
+ "487591ad879c256812347e825fc5fd8ea443b03f": {
+  "char": "協",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 拹 0.495",
+  "xref": 6780
+ },
+ "a58ebf0e4ef1c1b4bfcb21ab8642dd020ec71191": {
+  "char": "制",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 剃 0.523",
+  "xref": 6781
+ },
+ "682b61d92b23469c5b30490cc1a551d9d5ab2f5f": {
+  "char": "刷",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 聃 0.453",
+  "xref": 6782
+ },
+ "97490ade7c41e90810d329252060fd7b35ed3dfd": {
+  "char": "其",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 兵 0.395",
+  "xref": 6783
+ },
+ "c3c7a1d6fef4a7e1f6a0b57c56ffa7eaabac6120": {
+  "char": "麟",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 鏻 0.436",
+  "xref": 6758
+ },
+ "5c2057d67a51594cb68744f4710ab32538ab67bd": {
+  "char": "體",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 醴 0.527",
+  "xref": 6759
+ },
+ "d44faf73add8842d9bc7ddc14fe914674d1d7316": {
+  "char": "顯",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 顆 0.472",
+  "xref": 6760
+ },
+ "1a1b72b207f863f734b0759b60407b491697b4ec": {
+  "char": "顧",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 顢 0.479",
+  "xref": 6761
+ },
+ "9b21a7098076843927086a422226fa08eac3bb77": {
+  "char": "響",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 饗 0.443",
+  "xref": 6762
+ },
+ "38bc93c3cc83c309b838a1ab3b78e63cd908a457": {
+  "char": "覽",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 鑒 0.465",
+  "xref": 6763
+ },
+ "656e46d20dfe55a9f4e410b80fc17a842cd62452": {
+  "char": "齡",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.99; next 齝 0.451",
+  "xref": 6764
+ },
+ "72e0d0974fe73481558f43992b8cb46f476b8d6b": {
+  "char": "議",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 礒 0.525",
+  "xref": 6765
+ },
+ "b4dd856447acc32537553aa2e8d6ff345eda4402": {
+  "char": "藺",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 閵 0.584",
+  "xref": 6766
+ },
+ "9cc9e868b5c19caa3784f66f2f964e08f338d477": {
+  "char": "宋",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 釆 0.549",
+  "xref": 6752
+ },
+ "54c1cf1850b085deb9284b3a2a4d39603ed34ca9": {
+  "char": "完",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 克 0.43",
+  "xref": 6753
+ },
+ "4c9d87be1e01414c8d6c20923e7fa75c2dfb064c": {
+  "char": "助",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 阞 0.467",
+  "xref": 6754
+ },
+ "712427e8bd0471dad06f1c9501254d7e2873ab5d": {
+  "char": "別",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 刞 0.476",
+  "xref": 6755
+ },
+ "858a92a13d3df765a987b3120057f98a702ba5d5": {
+  "char": "作",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 佧 0.461",
+  "xref": 6756
+ },
+ "620eb8c16f851b0948fa1f9cea133241b4ac5aeb": {
+  "char": "但",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 泹 0.688",
+  "xref": 6757
+ },
+ "64a99f508d2cd6b9cc59fc9a91c3a18ae989835c": {
+  "char": "言",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 售 0.469",
+  "xref": 6743
+ },
+ "0313961a3879614b2abb6bb48a37cce877d118c2": {
+  "char": "見",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 晃 0.41",
+  "xref": 6744
+ },
+ "d974e9de5d6f07f593ad5b40fdbd5d1983a8c5e0": {
+  "char": "良",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 艮 0.51",
+  "xref": 6745
+ },
+ "5eef3f3f22d7a211d1f5f730f48c6ad5d2f2aea5": {
+  "char": "李",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.991; next 孛 0.459",
+  "xref": 6746
+ },
+ "02b4c9bc217bb6ba88486eafbc0e77dc5d48d489": {
+  "char": "技",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 枝 0.66",
+  "xref": 6747
+ },
+ "bffd00cb531c232c19624072da87d2f8b755b394": {
+  "char": "我",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 栽 0.492",
+  "xref": 6748
+ },
+ "a0dde9712ec52082f3b54976b31e2dfc13f12760": {
+  "char": "形",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 卌 0.392",
+  "xref": 6749
+ },
+ "c60cca13231e45eb1429a53dad854bdc71adb2a9": {
+  "char": "序",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 庢 0.467",
+  "xref": 6750
+ },
+ "b0dba4d2eaa137a410bd992f2f5934de1003b21f": {
+  "char": "巫",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 莁 0.403",
+  "xref": 6751
+ },
+ "60cb9f1b4bdcf8308818395e885471ba35e46674": {
+  "char": "請",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 綪 0.519",
+  "xref": 6729
+ },
+ "4b1c4fe9350825b4382b6f4559c2d81fc654eaa5": {
+  "char": "編",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 楄 0.565",
+  "xref": 6730
+ },
+ "0dba8fc2b1c24ad410838dcfba01a310d66ce05c": {
+  "char": "範",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 蔪 0.445",
+  "xref": 6731
+ },
+ "f71006b14044a1ba9178584d5816a1871d520f96": {
+  "char": "碼",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 媽 0.537",
+  "xref": 6732
+ },
+ "206a0240e28c8aa02160571c52b0ee209a2fba39": {
+  "char": "確",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 榷 0.472",
+  "xref": 6733
+ },
+ "316ff280656544ebfdbb28a70f4262590d9ddb07": {
+  "char": "潘",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 墦 0.588",
+  "xref": 6734
+ },
+ "c9785d0eccdcec658c1d9c95ce15bc51b0af3143": {
+  "char": "標",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 慓 0.742",
+  "xref": 6735
+ },
+ "5374daaa348b801f779552ae9ab907e85ae0333b": {
+  "char": "數",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 氀 0.492",
+  "xref": 6736
+ },
+ "d1e51e09ca15a69d7b60451606ef9c174776567d": {
+  "char": "慧",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 蒠 0.365",
+  "xref": 6737
+ },
+ "02f64b87128e383e75274da9b0ccfaa062b534bb": {
+  "char": "德",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.991; next 傯 0.419",
+  "xref": 6738
+ },
+ "fb71c0e6934e14a628bec3c5743767f3755b82db": {
+  "char": "影",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 顥 0.407",
+  "xref": 6739
+ },
+ "93a62378abcebdddd6c4eccc7657b27119d97b5f": {
+  "char": "廣",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 庸 0.421",
+  "xref": 6740
+ },
+ "054b5ae5b502e047ae57beac22b42fab00d9ef97": {
+  "char": "寫",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.991; next 蕮 0.446",
+  "xref": 6741
+ },
+ "1d2ece7b3708d949d6f2e3d92fc62c99398cbf63": {
+  "char": "審",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 蕃 0.606",
+  "xref": 6742
+ },
+ "327624a1d559bfa27e5a5184ba180fa7a4d9c018": {
+  "char": "致",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.991; next 攷 0.422",
+  "xref": 6720
+ },
+ "58e45d68460b3a13d47d280a24ca23d23d231bd0": {
+  "char": "科",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 抖 0.534",
+  "xref": 6721
+ },
+ "6567e22ecb577b41adf3cd36aaf1d732cf8f9fe8": {
+  "char": "界",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 舁 0.527",
+  "xref": 6722
+ },
+ "c46e67181ba9b6feb274fde6fbe3c4bb6a9b6537": {
+  "char": "為",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 馬 0.38",
+  "xref": 6723
+ },
+ "f9496727a478ec763976fe23cff4186a94dafcf9": {
+  "char": "是",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 昊 0.488",
+  "xref": 6724
+ },
+ "963ea3287fd25dab7fdda575644461a807822c13": {
+  "char": "施",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 旃 0.578",
+  "xref": 6725
+ },
+ "48b209a05e2d6f237cf86137bd5515f9684ef813": {
+  "char": "政",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 改 0.463",
+  "xref": 6726
+ },
+ "d2343d6eaacd8438b081d5032f2523a421ef8d20": {
+  "char": "括",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 恬 0.629",
+  "xref": 6727
+ },
+ "fbc9e1d0834d1c8532405d276f569ac259882a09": {
+  "char": "指",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 栺 0.616",
+  "xref": 6728
+ },
+ "1a7fb0fb22a6c02ff935bf6ec478e430932972bc": {
+  "char": "面",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 而 0.603",
+  "xref": 6713
+ },
+ "135146aa4471f9a477320f227a019fd91be6a3a0": {
+  "char": "重",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 單 0.477",
+  "xref": 6714
+ },
+ "3dd3ec0c4bc7fc798f60159b315d08604c48dbac": {
+  "char": "負",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 貢 0.463",
+  "xref": 6715
+ },
+ "3b571db3c5ac2f56150f6c65b7e4cfdf150e4973": {
+  "char": "訂",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 討 0.542",
+  "xref": 6716
+ },
+ "a1e6a25985270dce3441c3f49d53a98d691ff5fb": {
+  "char": "計",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 詊 0.575",
+  "xref": 6717
+ },
+ "a1cbcc07d9b9be710efd71ed3a95603032473fbe": {
+  "char": "要",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 耍 0.566",
+  "xref": 6718
+ },
+ "c17ff40cb77b3587c83b1e45d058b0f3cbf3705b": {
+  "char": "范",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 菹 0.474",
+  "xref": 6719
+ },
+ "d47ed06715782f317c71da80150b36f7f68ce8a4": {
+  "char": "澤",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 懌 0.581",
+  "xref": 6708
+ },
+ "f4f656ac8b2a98d02cf736f35ea581d2ecee724c": {
+  "char": "學",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 礐 0.588",
+  "xref": 6709
+ },
+ "0c2da034d1d1f3bf269f4f7db723efab2860ab24": {
+  "char": "餘",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.673; next 酴 0.488; low confidence: bold heading face, matched at regular weight",
+  "xref": 6710
+ },
+ "1c6ce245ef47d77fe7776084eed90fa3fd270273": {
+  "char": "鄭",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 鄖 0.469",
+  "xref": 6711
+ },
+ "c341e9b3ad76a409fcabc9bf04fc6c2393108af6": {
+  "char": "適",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 迶 0.448",
+  "xref": 6712
+ },
+ "db4c94968e757b81be2c793561ff31779265017f": {
+  "char": "該",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 詨 0.517",
+  "xref": 27
+ },
+ "e8176e45a852177008e4dacf32c548cd9de47949": {
+  "char": "詢",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 眴 0.52",
+  "xref": 28
+ },
+ "64670817b71597fa866a602c7be258f837bb37ac": {
+  "char": "述",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 遠 0.485",
+  "xref": 37
+ },
+ "4e9bac6fd5cf6bb4010efd05b65bf517cbd341c2": {
+  "char": "市",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 巿 0.965",
+  "xref": 39
+ },
+ "e04374c47d400162379c1ee8f852cc37c6427dc1": {
+  "char": "布",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 苟 0.437",
+  "xref": 40
+ },
+ "f880f39ffc203752a53aa347a0034a9e81dae1e9": {
+  "char": "本",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 木 0.777",
+  "xref": 41
+ },
+ "374c225f1b235f5012a5beb9e2af130cd62cb7c3": {
+  "char": "民",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 冉 0.473",
+  "xref": 42
+ },
+ "63ad8da1ddef4403070ac9a121748d25f6764ea2": {
+  "char": "用",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 甲 0.668",
+  "xref": 43
+ },
+ "1158e8fb9d94adbe36ffd85ae2fd7b0d0799f0e4": {
+  "char": "由",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.999; next 中 0.535",
+  "xref": 44
+ },
+ "17eb18321e2a4da05b7fca068413678bf4a79eb0": {
+  "char": "目",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.999; next 忖 0.514",
+  "xref": 45
+ },
+ "3737cb79c92ff4fb1bdcbc59af1269936c8978e1": {
+  "char": "件",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 仲 0.568",
+  "xref": 46
+ },
+ "122aae53ca174f727866e6dfe35e3aaa6965678b": {
+  "char": "份",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 扮 0.574",
+  "xref": 47
+ },
+ "00f5924acc8d4bde6efdaccb2eb25415e472bfe6": {
+  "char": "列",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 刊 0.475",
+  "xref": 48
+ },
+ "e1ba8d83cc41e580f628bce58d7b2135cafc232f": {
+  "char": "印",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.999; next 卬 0.598",
+  "xref": 49
+ },
+ "fbfb34ca09d4edfd503416a27f685545532d76f0": {
+  "char": "同",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 向 0.595",
+  "xref": 50
+ },
+ "da9ef4e9402af1461e64b42b4d16e3f4289df6e6": {
+  "char": "合",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 台 0.432",
+  "xref": 51
+ },
+ "597de5aa7c4b36bb860bd03b09f6652a7997a5be": {
+  "char": "如",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 蚶 0.417",
+  "xref": 52
+ },
+ "f515fbea6eb861abdbcdfe2ee60490fda1f4c9a9": {
+  "char": "字",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 芓 0.502",
+  "xref": 53
+ },
+ "8a7c9ddaccf1090084b8e5ed50f5c4d962996536": {
+  "char": "存",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 荏 0.498",
+  "xref": 54
+ },
+ "c85f49d5a7dfee9273c7d35dc4e0f8cca2185e9e": {
+  "char": "式",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 武 0.417",
+  "xref": 55
+ },
+ "604f10dd56dd4ea293c3dddeeef36874685bfaf0": {
+  "char": "有",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 冇 0.777",
+  "xref": 56
+ },
+ "72017fda808a7cbee3047e3f70c9e5f14fc00141": {
+  "char": "考",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 者 0.408",
+  "xref": 57
+ },
+ "f5d218e735e02793dff168099a253eb51416c675": {
+  "char": "行",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 忨 0.431",
+  "xref": 58
+ },
+ "6c1a6639881d2e94bd8a1382ca9405bc607ceaca": {
+  "char": "動",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 勳 0.564",
+  "xref": 64
+ },
+ "afd6d56027aafbfc74a00811664d3d66ad5aeb40": {
+  "char": "務",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 鴉 0.362",
+  "xref": 63
+ },
+ "c1a6b23f2acdbb74dc6a871c54356de62f7c018b": {
+  "char": "香",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 昏 0.47",
+  "xref": 67
+ },
+ "df67b2c7e4da425b9931063d0eee44375042bc66": {
+  "char": "原",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 尿 0.435",
+  "xref": 68
+ },
+ "619e3a22b6722f91b194302682fb408e950c51df": {
+  "char": "員",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.999; next 貢 0.493",
+  "xref": 69
+ },
+ "610bdefb5f7d6badfb641ed9eda1d06bc8ef2067": {
+  "char": "套",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 奔 0.357",
+  "xref": 70
+ },
+ "88a7e111deb779e6efde758b1d21f38b88e88a61": {
+  "char": "差",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 羌 0.406",
+  "xref": 71
+ },
+ "5b9a978697d2c638f2245aa2270b0aae754994bd": {
+  "char": "時",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 詩 0.497",
+  "xref": 72
+ },
+ "51bcfc2f2afb95161d9bc362c7fbf5f5cca25a38": {
+  "char": "書",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 貫 0.465",
+  "xref": 73
+ },
+ "027aea767da5ef4c0707b63b250e01e219b7decf": {
+  "char": "根",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 拫 0.774",
+  "xref": 74
+ },
+ "0b60b19d63123d04a84430f880effd169e2f0aa5": {
+  "char": "消",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 悄 0.559",
+  "xref": 75
+ },
+ "8494b675bcfac098fb38ab93352a568b4bd42c40": {
+  "char": "閱",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 閌 0.616",
+  "xref": 77
+ },
+ "8a61d45c5cf6b57a57e2feb14fc6e2b8fe257183": {
+  "char": "據",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.991; next 壉 0.618",
+  "xref": 78
+ },
+ "09338dda9f00790c6fe2789a42af65bc1a4737e9": {
+  "char": "與",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 輿 0.406",
+  "xref": 80
+ },
+ "03e47b6c0ae85cfb6a1ddb1c42be12a25ffdb590": {
+  "char": "i",
+  "source": "Times New Roman at 108 px/em, IoU 0.597; next r 0.597; low confidence: bold heading face, matched at regular weight",
+  "xref": 6804
+ },
+ "2178857300223ba77438813f8b2a16070b00c30c": {
+  "char": "e",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.901; next c 0.689",
+  "xref": 6805
+ },
+ "8a0cf3cb10d1164d0aec7ac58c979901edb0857e": {
+  "char": "S",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.89; next S 0.681",
+  "xref": 6806
+ },
+ "ed419ab0ef528c585dc3ff157332f5591e252873": {
+  "char": "P",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.93; next P 0.717",
+  "xref": 6807
+ },
+ "868476c3e90ffdc761b30a1f402eeff11ac64838": {
+  "char": "O",
+  "source": "Times New Roman at 108 px/em, IoU 0.527; next Ó 0.495; low confidence: bold heading face, matched at regular weight",
+  "xref": 6808
+ },
+ "6cf3fc101efc5cc2470544ef0807c2f9767c6ebc": {
+  "char": "M",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.672; next Ｍ 0.639; low confidence: bold heading face, matched at regular weight; read as Latin M (identical glyph to Greek/Cyrillic Μ)",
+  "xref": 6809
+ },
+ "59d25377c247b0d042b06fd1e7916af876dd534a": {
+  "char": "I",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.778; next L 0.75; low confidence: bold heading face, matched at regular weight",
+  "xref": 6810
+ },
+ "09a286ab14e07aef9b96beffdd5d66c07ff670a8": {
+  "char": "E",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.745; next F 0.697; low confidence: bold heading face, matched at regular weight",
+  "xref": 6811
+ },
+ "bd0200901ca133758ba55069c7b3c9ca3984196c": {
+  "char": "B",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.751; next E 0.585; low confidence: bold heading face, matched at regular weight",
+  "xref": 6812
+ },
+ "15e8158512e6d3113994942541519f308e62921a": {
+  "char": "A",
+  "source": "Times New Roman at 108 px/em, IoU 0.609; next Á 0.562; low confidence: bold heading face, matched at regular weight",
+  "xref": 6813
+ },
+ "a84c772e701b4e059f350300731bfc68a567b469": {
+  "char": "8",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.851; next 8 0.591",
+  "xref": 6814
+ },
+ "84ef80cf9fca53d6fc2198acabc036e154ed37d5": {
+  "char": "7",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.923; next 7 0.648",
+  "xref": 6815
+ },
+ "3228afd1810259d92ba910949a5adc9722e87b25": {
+  "char": "6",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.882; next ô 0.547",
+  "xref": 6816
+ },
+ "c891297010f541876aefd8a36218af397ce9dec9": {
+  "char": "4",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.802; next 4 0.66",
+  "xref": 6817
+ },
+ "7fd71c757e5986ab565f45751753179a684e0750": {
+  "char": "2",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.974; next 2 0.493",
+  "xref": 6818
+ },
+ "656b24da592baffbd1ec49c914c0f22be9fa8b65": {
+  "char": "1",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next l 0.909",
+  "xref": 6819
+ },
+ "6311546fe8b905db4db950414ba324935bd7f262": {
+  "char": "0",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.98; next O 0.793",
+  "xref": 6820
+ },
+ "410acaf5c0ba3588413dfa816d5cb22345d8d7d6": {
+  "char": ".",
+  "source": "Times New Roman at 108 px/em, IoU 0.915; next . 0.808",
+  "xref": 6821
+ },
+ "b6c719ad62f12aa138561905d9ec3079a7f97734": {
+  "char": "‐",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.86; next - 0.86",
+  "xref": 6822
+ },
+ "b2cd250611ac70b7e627468db003e5d17ee38007": {
+  "char": ")",
+  "source": "DFKaiShu-W5 at 108 px/em, IoU 0.776; next ) 0.766; low confidence: bold heading face, matched at regular weight",
+  "xref": 6823
+ },
+ "4371320a13e75bb863c5c90c3349a248d3992e7e": {
+  "char": "(",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.791; next ( 0.767; low confidence: bold heading face, matched at regular weight",
+  "xref": 6824
+ },
+ "46d7ac3e4f15dc25c087a48127e4e00b4126f8f7": {
+  "char": "產",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 厘 0.438",
+  "xref": 83
+ },
+ "50eefe3fd3686753f73404c1c823467b5612ac46": {
+  "char": "略",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 峈 0.664",
+  "xref": 84
+ },
+ "46ce94441336dcf23a6dfde6c57da7d3ffd4c8f7": {
+  "char": "符",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.991; next 苻 0.597",
+  "xref": 85
+ },
+ "9105b406dcdb82fcbeaef22c5b58c43baf7ead06": {
+  "char": "造",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 迼 0.564",
+  "xref": 86
+ },
+ "8c0a1b6619271546d9a7d0df3115bf63e8fa8536": {
+  "char": "部",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 郃 0.5",
+  "xref": 87
+ },
+ "2f6432871073b3dc3d8d6b8faa51da5ef38b74f5": {
+  "char": "描",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 媌 0.557",
+  "xref": 88
+ },
+ "4c244321d0201ab648727c0c205e646e9e6d576d": {
+  "char": "提",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 徥 0.648",
+  "xref": 89
+ },
+ "cecc27c23c2fe482eab1732b29d59171a33a44ad": {
+  "char": "港",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 湝 0.383",
+  "xref": 90
+ },
+ "8f97c80443159a7e0fdc863313f902344448eb8b": {
+  "char": "畫",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 晝 0.651",
+  "xref": 91
+ },
+ "0dd7cfad5a7733eea0f3b52c206286cededcedf2": {
+  "char": "發",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.991; next 癹 0.354",
+  "xref": 92
+ },
+ "a1109a48de219917c01b11b1a212b524b2d2d289": {
+  "char": "策",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 茦 0.683",
+  "xref": 93
+ },
+ "26c4ecf797e49249176e969d87ba139ba617bea4": {
+  "char": "筆",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 莗 0.523",
+  "xref": 94
+ },
+ "859867eb331f8984518bc8ed3b99547e106dc5f9": {
+  "char": "結",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 給 0.551",
+  "xref": 95
+ },
+ "e3947d7a9e14da3c1a686eec475160ac0c1f79f3": {
+  "char": "載",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 臷 0.473",
+  "xref": 96
+ },
+ "ac808cff75d9363a40271dd9e71f23e720269021": {
+  "char": "基",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 惎 0.545",
+  "xref": 102
+ },
+ "4a84c97f8535e056788f06bd41aadb94b41246fb": {
+  "char": "常",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 棠 0.589",
+  "xref": 103
+ },
+ "c3358d2c0ae940d740c7fb90564bb43189bf6c95": {
+  "char": "帶",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 帚 0.469",
+  "xref": 104
+ },
+ "76968dd3d483089a86fe67ac5a5477d9e06bca7a": {
+  "char": "推",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 惟 0.628",
+  "xref": 105
+ },
+ "c9fed311cf332ff2dc54ede58f406dbfc64cb442": {
+  "char": "現",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 粯 0.625",
+  "xref": 106
+ },
+ "c1d2b8291bdefcef4a2fb247e901e1982b0973db": {
+  "char": "法",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 佉 0.685",
+  "xref": 110
+ },
+ "058d0b39db3fc08fe666781d9ff3312d454f505e": {
+  "char": "的",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 虳 0.453",
+  "xref": 111
+ },
+ "ff1dd924976c84acc46cf6d23a39920a0082674e": {
+  "char": "表",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 羑 0.433",
+  "xref": 112
+ },
+ "ac7ae689bfc8fa60b641e67f1602716c56181de7": {
+  "char": "便",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 使 0.55",
+  "xref": 113
+ },
+ "9315021c2fcbd9652571ca8ef0c4915aae7f0e07": {
+  "char": "則",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 刐 0.526",
+  "xref": 114
+ },
+ "cf9289d6b1171b80dc03b9334f80d100e1ad01b7": {
+  "char": "品",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 晶 0.541",
+  "xref": 115
+ },
+ "6c60475717b5e738428c0ca0049e137a9f47a18c": {
+  "char": "型",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 塱 0.369",
+  "xref": 116
+ },
+ "aecb7fdbed80e72461b183b65a0732a4eb33b987": {
+  "char": "刊",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 利 0.491",
+  "xref": 131
+ },
+ "fcf225e26d34331e76013b49050d2be2c5173f57": {
+  "char": "並",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 益 0.484",
+  "xref": 140
+ },
+ "26f004cbf0f9e69f10d2442520cd898357d6dd01": {
+  "char": "事",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 倳 0.496",
+  "xref": 141
+ },
+ "de7d77c661c6d0890bda93fbe7a4e60b6e4321ee": {
+  "char": "拆",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 折 0.754",
+  "xref": 156
+ },
+ "dbde277b85d82aee05ecb17375c6855fb41b6754": {
+  "char": "諮",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 詴 0.439",
+  "xref": 160
+ },
+ "414f357a46e2c3949dfaa15c1cdbbce81693b186": {
+  "char": "選",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.99; next 還 0.426",
+  "xref": 161
+ },
+ "649a5311b898695765634658c9a61ff05079bf2e": {
+  "char": "應",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 痭 0.398",
+  "xref": 162
+ },
+ "7abc0dfede086713bf67183ce25cf10a5c08f437": {
+  "char": "教",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 敦 0.415",
+  "xref": 6826
+ },
+ "9e3b60a1d35ae34ac43b111efec6c92117439a9e": {
+  "char": "採",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.989; next 棌 0.589",
+  "xref": 6827
+ },
+ "73b59cc0ce7ecae12a43b50e6d247b32a45ad84f": {
+  "char": "授",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 綬 0.472",
+  "xref": 6828
+ },
+ "539005f053a4ddbb1561d4faf696c415c3f9ce89": {
+  "char": "措",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 惜 0.663",
+  "xref": 6830
+ },
+ "c703a236e24aa3eea9fad36d5ca9f5c14ac76466": {
+  "char": "得",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 徥 0.512",
+  "xref": 6831
+ },
+ "f1504275d7de15f5afba5998612849777af9f0d9": {
+  "char": "張",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 脹 0.571",
+  "xref": 6832
+ },
+ "518425d0ea5de18eb6a3fdf8097cf79543fccdd8": {
+  "char": "康",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 疌 0.499",
+  "xref": 6833
+ },
+ "bef0e15f079bced74cbfd22a7686d331a17ce7ad": {
+  "char": "專",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 惠 0.564",
+  "xref": 6835
+ },
+ "fde6059020f0bccbf18d0cdf0f960f5766ae341d": {
+  "char": "國",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 囤 0.486",
+  "xref": 6837
+ },
+ "29d6f324b09b4b603dd54406e149a12d6292f61d": {
+  "char": "問",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 間 0.646",
+  "xref": 6838
+ },
+ "b5a5f3aa2fb515f89734890816a570b7a0502dbf": {
+  "char": "免",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 見 0.37",
+  "xref": 164
+ },
+ "0c546497f7806b7342387312648ea271afcc7a9a": {
+  "char": "(",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next ( 0.755",
+  "xref": 170
+ },
+ "dc1da6713808b547174c42163a2a0fdcc9558da5": {
+  "char": ")",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next ) 0.788",
+  "xref": 171
+ },
+ "fd6bf7d53fe3d7889bcbd22ebc92bbb76873dad3": {
+  "char": ".",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 1.0; next ‚ 0.551",
+  "xref": 172
+ },
+ "b3415b6c2e7f2513e276be75396e1feac974eeaa": {
+  "char": "1",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next l 0.91",
+  "xref": 173
+ },
+ "b913d779e80a93f900d09a09a9dfaa4cbf47a6ba": {
+  "char": "2",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 2 0.502",
+  "xref": 174
+ },
+ "ba3badcb5ec294902d046e88022a40357136b866": {
+  "char": "3",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.985; next 3 0.497",
+  "xref": 175
+ },
+ "72151d60a11be5a27a5d81f17428d35cbd5e3ee9": {
+  "char": "5",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.989; next 5 0.518",
+  "xref": 176
+ },
+ "d63364801fcfae08985ab456130e4182d196237c": {
+  "char": "闡",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 闉 0.677",
+  "xref": 177
+ },
+ "aa669e6f3bf061a32fdebd69ceea154500f4f286": {
+  "char": "舉",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 礜 0.599",
+  "xref": 179
+ },
+ "dd7d31dbaf86a6a8e1b9e8158fa92a368ad97d67": {
+  "char": "礎",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 檚 0.581",
+  "xref": 180
+ },
+ "90096e3863ae643cb9b3b59a99852d111ae4f1f9": {
+  "char": "藉",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 籍 0.57",
+  "xref": 181
+ },
+ "cb98f57d4e283eb2092e306c63fd946f9ada9a8b": {
+  "char": "特",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 持 0.583",
+  "xref": 6849
+ },
+ "f192f5e0ed1f57c14a781bcaf096a0c12ea1f367": {
+  "char": "浩",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 洁 0.643",
+  "xref": 6850
+ },
+ "701e4f3ed838bf7084826cd0f1d76f3c23d91399": {
+  "char": "泰",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 奉 0.617",
+  "xref": 6851
+ },
+ "50087034cce8875365a4979e823f54a35660d7f9": {
+  "char": "料",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.99; next 枓 0.55",
+  "xref": 6854
+ },
+ "55e87dadaac66c3f00277bc7883a77bbf8e54aed": {
+  "char": "效",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 敳 0.401",
+  "xref": 6855
+ },
+ "3a5bedc27e4f6a1ca2b1aa7d242da9aa92b19bd8": {
+  "char": "家",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 冢 0.436",
+  "xref": 6856
+ },
+ "fb7b3d947a91caa733523f241aff573202db491a": {
+  "char": "倫",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 偷 0.542",
+  "xref": 6860
+ },
+ "d7178b0b53a8cdd1a344ba531b14482287778054": {
+  "char": "個",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 棝 0.696",
+  "xref": 6861
+ },
+ "ea899d524d2950d282416f9bf3a26c44b1230247": {
+  "char": "們",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 捫 0.602",
+  "xref": 6862
+ },
+ "4bc895ba8f00caf73d8f9126c8bf69f9f4e784c8": {
+  "char": "費",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 贊 0.516",
+  "xref": 195
+ },
+ "3fa8b97cbe4b6288bfd9743256d17cfc3daf8e4b": {
+  "char": "謝",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 榭 0.448",
+  "xref": 6848
+ },
+ "745e6c1d0c38a0fe350849f9f279989d25be521f": {
+  "char": "織",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.991; next 蟙 0.675",
+  "xref": 6839
+ },
+ "2d0fe5302f36637221623e99cb15310897f93a3f": {
+  "char": "簡",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 簢 0.634",
+  "xref": 6840
+ },
+ "45002bd0eefd8f44eb5bd771d60eefbc876aa2ba": {
+  "char": "瀏",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 懰 0.615",
+  "xref": 6841
+ },
+ "794a41631f319ce8efd8c1cf538dd89039916196": {
+  "char": "擴",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 壙 0.598",
+  "xref": 6842
+ },
+ "6dba2a514896d5cffa56d362ea009c1f917e18fe": {
+  "char": "點",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 黯 0.456",
+  "xref": 6843
+ },
+ "de5990b2429ca00bd90341761c3d5204cbf2b10d": {
+  "char": "韓",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 幃 0.554",
+  "xref": 6844
+ },
+ "2012b6a2f6001bb74032673a4235b97ff32d6af5": {
+  "char": "鍾",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 緟 0.613",
+  "xref": 6845
+ },
+ "454e04de3acca13ea31de3390b9249d4ee13166f": {
+  "char": "還",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 遣 0.471",
+  "xref": 6846
+ },
+ "1a6ada9e1e711ac1ca62617ff4ae7e04db0abd67": {
+  "char": "轄",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 螛 0.506",
+  "xref": 6847
+ },
+ "2310e56e3e1389213fb75f039e113c38da657e97": {
+  "char": "成",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 戍 0.521",
+  "xref": 6912
+ },
+ "43600a16db663962691c860332c1a97221079f60": {
+  "char": "年",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 牢 0.436",
+  "xref": 6914
+ },
+ "4495307625336f5769f8bf429a869022095416cc": {
+  "char": "帆",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 岓 0.538",
+  "xref": 6915
+ },
+ "1cbe75432c64b60cf1e5c42ab5f09f3355dcba88": {
+  "char": "安",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.991; next 守 0.411",
+  "xref": 6916
+ },
+ "fac7dedf11c71671cf2642e1b201de131e526566": {
+  "char": "多",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.988; next 蚤 0.277",
+  "xref": 6919
+ },
+ "d292d57c7b36cebff8c44ff6e0ee76088e23b222": {
+  "char": "在",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 狂 0.389",
+  "xref": 6920
+ },
+ "4c21301062ad53c406eafc5edbf7ed998f8b768c": {
+  "char": "地",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 池 0.558",
+  "xref": 6921
+ },
+ "ab4ab519648f2838d9f52d515ef1dbefa8dc8af9": {
+  "char": "向",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 同 0.594",
+  "xref": 6923
+ },
+ "41a0ce09d7e5ce29c44804272ccd196bf36cbb63": {
+  "char": "共",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 井 0.449",
+  "xref": 6927
+ },
+ "a4b634f1e675c7eaacf22f841e0725343f600074": {
+  "char": "全",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 屳 0.44",
+  "xref": 6928
+ },
+ "32794aff169215cdb8adab7670d8de1028d35931": {
+  "char": "先",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 失 0.466",
+  "xref": 6929
+ },
+ "a4b77e61b5537b6ebd843e6a686835a9dda4e6de": {
+  "char": "光",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 兄 0.409",
+  "xref": 6930
+ },
+ "85ba28cde25f029df70ebbd001af15735d7d5199": {
+  "char": "任",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 仟 0.541",
+  "xref": 6932
+ },
+ "5c131bb1a572708f69de8bfadfcc31e0cf4b921c": {
+  "char": "交",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.987; next 艾 0.493",
+  "xref": 6934
+ },
+ "90ed7c1caee5851d3ee9cb5ad638b735a9af59fe": {
+  "char": "立",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 岦 0.386",
+  "xref": 6935
+ },
+ "57fbe348f9dca0cdf285a35f53959597f77862b6": {
+  "char": "示",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 亍 0.592",
+  "xref": 6936
+ },
+ "8793284efae7f4d7eaedff133638847eda320245": {
+  "char": "申",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.999; next 屮 0.642",
+  "xref": 6938
+ },
+ "6dcb646a64ef92141e8cbfe8f549e3e9662fbc49": {
+  "char": "生",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 牛 0.451",
+  "xref": 6941
+ },
+ "cefb8a2262d38ddef449e35e69c3f219b8fce4eb": {
+  "char": "永",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 水 0.47",
+  "xref": 6942
+ },
+ "c1289c90c724a4864e12cd02cda02f62c16c6183": {
+  "char": "正",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.999; next 王 0.593",
+  "xref": 6944
+ },
+ "0081cd247ff3ea56a7aa81d5781a7098b4055c79": {
+  "char": "未",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 末 0.757",
+  "xref": 6945
+ },
+ "06af7cc61b99b1764cc373533cf5a5318f169492": {
+  "char": "平",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 丁 0.476",
+  "xref": 6947
+ },
+ "eda1355ea99c127b062afac7164114adbf075c48": {
+  "char": "外",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 仲 0.368",
+  "xref": 6950
+ },
+ "1d49cc80cfbd942cc2163a3ae92db2806288c010": {
+  "char": "何",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 河 0.493",
+  "xref": 6905
+ },
+ "c6812a834292f48d0e65172f551a4370f11634d2": {
+  "char": "自",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 冉 0.57",
+  "xref": 6907
+ },
+ "c20bd733c798240887f6ee98247806be86a1539f": {
+  "char": "此",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 茈 0.521",
+  "xref": 6909
+ },
+ "cec7fd65a5333a7a860a1e99c6e2ea0ef2837051": {
+  "char": "收",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 畋 0.485",
+  "xref": 6911
+ },
+ "778ce8d2f70bcfa1fac8a6f1bf55ab8dcc531adb": {
+  "char": "絡",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 終 0.567",
+  "xref": 6894
+ },
+ "fab9b1c9749409eec60e3704785949eafab70b1c": {
+  "char": "等",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 筈 0.397",
+  "xref": 6896
+ },
+ "1ab929ed5933cd5b8950fea0be1fd561bcd288c5": {
+  "char": "程",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 悜 0.583",
+  "xref": 6897
+ },
+ "7c7ff4d9e5ece9ae423ebf91dd2500eda0da5c13": {
+  "char": "棠",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 常 0.587",
+  "xref": 6900
+ },
+ "c5caf45380d18c41de60e8982aac96627b3a97db": {
+  "char": "曾",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 曹 0.456",
+  "xref": 6901
+ },
+ "b534eb20da0ba72b109be7c6c589c1619336f075": {
+  "char": "普",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 沓 0.434",
+  "xref": 6902
+ },
+ "ad8e1134086d7499ca3ce14fd9ba555bf7092630": {
+  "char": "就",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 勍 0.416",
+  "xref": 6904
+ },
+ "c4cf644a995f57c589779b2e4e019b00aa9d9d34": {
+  "char": "陳",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 陣 0.563",
+  "xref": 6880
+ },
+ "13df5575babb21417c996a01e5ff85cc7fb91c81": {
+  "char": "透",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 逶 0.457",
+  "xref": 6882
+ },
+ "4b92fb54543c8d24cfd728249e348903ca749b9e": {
+  "char": "通",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 逋 0.611",
+  "xref": 6884
+ },
+ "938ad5217262ab394c836289778c9be0b8c17db4": {
+  "char": "這",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 道 0.488",
+  "xref": 6885
+ },
+ "18265086d780650cac7f89fbb2af158c5961377a": {
+  "char": "軟",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 欶 0.56",
+  "xref": 6886
+ },
+ "ab42f290ca7cdf3ffd2963b506517b275bcae919": {
+  "char": "責",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.998; next 貴 0.619",
+  "xref": 6887
+ },
+ "760bd67eb770fcb2a1cbbae0866aa6f93fdd1a4c": {
+  "char": "規",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 覘 0.539",
+  "xref": 6888
+ },
+ "9e406dc8429611309a485829e43e68fd9b0bdb3b": {
+  "char": "術",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 衛 0.446",
+  "xref": 6889
+ },
+ "4b21ab9bd6966289baf739bdea2f31a504873ca5": {
+  "char": "組",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 鉏 0.54",
+  "xref": 6890
+ },
+ "a51ebd752ab3f64786570ddf3ef99513bc8fa23e": {
+  "char": "細",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 紬 0.641",
+  "xref": 6891
+ },
+ "2654a21a7c511afd95addce2630dca7917f34ef9": {
+  "char": "媚",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 煝 0.653",
+  "xref": 6876
+ },
+ "4a601a575708e385c7ebdaab7818f06a394a77a6": {
+  "char": "博",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 傅 0.548",
+  "xref": 6877
+ },
+ "d4f5768f5bf0cdcdd37ce7a11edc07857fe69705": {
+  "char": "最",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 毃 0.354",
+  "xref": 6878
+ },
+ "4c388ab128fdfed59221b2f969fc8c9960effe6c": {
+  "char": "陸",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 稑 0.51",
+  "xref": 6879
+ },
+ "82096eb4e8c19f815f85cc8f78dcdfe8945802c7": {
+  "char": "彥",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 喭 0.357",
+  "xref": 6864
+ },
+ "e77d0a24d0d208a4cf12cebf1f5de813c59e3392": {
+  "char": "姚",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 咷 0.53",
+  "xref": 6865
+ },
+ "a1af3c73e78db32657576412bd036b2d60a8f33d": {
+  "char": "姜",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 美 0.435",
+  "xref": 6866
+ },
+ "d4508e9ade93d9f0df61d76829b6fa7a7e8f4c22": {
+  "char": "南",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 卣 0.474",
+  "xref": 6868
+ },
+ "3ffd7aeb5a4e93eef733e7078213a01bfb803f0d": {
+  "char": "前",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 萴 0.436",
+  "xref": 6870
+ },
+ "da35b1ed7b647fa3bb87985ca035b2e1fe2b73b7": {
+  "char": "者",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 考 0.406",
+  "xref": 6872
+ },
+ "ad910afbcb6b79d470b23050375b24decdcf40f1": {
+  "char": "版",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 眅 0.552",
+  "xref": 6874
+ },
+ "4928b7772957779bcbe53815f0837daa94991cd0": {
+  "char": "讓",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 爙 0.657",
+  "xref": 228
+ },
+ "4967e869a67360f2a9d0abedd1d4c3a4af2c36f9": {
+  "char": "戴",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 瀻 0.423",
+  "xref": 6960
+ },
+ "c7335b1287b29cf98737ecd6781debfcbdb5c7a7": {
+  "char": "遺",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 造 0.467",
+  "xref": 6962
+ },
+ "9529b8439c352b2e296d0817fc96c5a3871dd24c": {
+  "char": "賴",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 愩 0.469",
+  "xref": 6963
+ },
+ "0051f4f95a175da5dade547d733a07713fa22918": {
+  "char": ")",
+  "source": "Times New Roman at 108 px/em, IoU 0.905; next ) 0.77",
+  "xref": 6958
+ },
+ "a91f30b44aea444f0e82169c1ce865d3333f5ed5": {
+  "char": "(",
+  "source": "Times New Roman at 108 px/em, IoU 0.894; next ( 0.795",
+  "xref": 6959
+ },
+ "e5edbddb17bbd7710ece3844d00dcd5f4619a7ed": {
+  "char": "寶",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 實 0.567",
+  "xref": 6951
+ },
+ "e4729f8dc9ea6996d6bc0a083c6cef1647e87364": {
+  "char": "麗",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.995; next 麓 0.495",
+  "xref": 6952
+ },
+ "81ff843b45fb0342c510fb05554970bb89469d68": {
+  "char": "關",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.991; next 闣 0.525",
+  "xref": 6953
+ },
+ "489fed61479b4ce170d466b7783a1f10544201e0": {
+  "char": "鏡",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.992; next 鐿 0.493",
+  "xref": 6954
+ },
+ "24b9afd9a8518ba651d40a5f1c769dedd146217e": {
+  "char": "懷",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.994; next 瀤 0.701",
+  "xref": 6955
+ },
+ "c25795455f5ea4eba9ec8b740d1c888bd5797da5": {
+  "char": "題",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.996; next 韙 0.51",
+  "xref": 6956
+ },
+ "d91becce3fe4fdc52ad05389aed6352ccb5769dc": {
+  "char": "謹",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.997; next 瑾 0.548",
+  "xref": 6957
+ },
+ "35b0454adca10546172956fee5e1057ff5fe7fe1": {
+  "char": "燿",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.99; next 櫂 0.596",
+  "xref": 259
+ },
+ "d80119bb1e30bbb6ccf93249938421d551a652ad": {
+  "char": "芃",
+  "source": "MingLiU 3.21 at 108 px/em, IoU 0.993; next 几 0.458",
+  "xref": 260
+ },
+ "df6026cbebfc2bc357141eaac41ac55ba7d5424b": {
+  "char": "特",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.997; next 持 0.551",
+  "xref": 11198
+ },
+ "e891315a73a4f9fd7ce218e56b46985f8f49a940": {
+  "char": "香",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.999; next 秀 0.451",
+  "xref": 11199
+ },
+ "5eca09e3e97ecbda157dcd4a8dbc0fd8f3ad2a63": {
+  "char": "港",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.994; next 湝 0.382",
+  "xref": 11229
+ },
+ "b7cd681dca30dc49c1953128a8f072c5c3607e6b": {
+  "char": "別",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.996; next 刞 0.482",
+  "xref": 11223
+ },
+ "bafc73d0eb164b746a81c670fbd84902a3486646": {
+  "char": "宋",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.997; next 釆 0.531",
+  "xref": 11224
+ },
+ "08eb6c98e06fd3fb9ee4a6df5c036a115951d5f8": {
+  "char": "序",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.992; next 庢 0.42",
+  "xref": 11225
+ },
+ "b159a1be130f463b32874b9448996180b0894b2d": {
+  "char": "形",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.998; next 卌 0.38",
+  "xref": 11226
+ },
+ "d84db0e99bcc4cdc9a4f6396eb6c19d1fd1f13a8": {
+  "char": "技",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.993; next 枝 0.612",
+  "xref": 11227
+ },
+ "19823eaab1c8d0fe6da2806a96fa2bb3babdb28b": {
+  "char": "言",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.999; next 肯 0.463",
+  "xref": 11228
+ },
+ "ff3a63524a5cebb347494ec1c7ab073ecee38b66": {
+  "char": "四",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.999; next 凵 0.477",
+  "xref": 11204
+ },
+ "e2c0bebc84884610d5e66dca278bab558c1e18ca": {
+  "char": "件",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.998; next 仲 0.568",
+  "xref": 11205
+ },
+ "a72b3ee8c0800065b557025d930ddf0e4f586b23": {
+  "char": "印",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.996; next 卬 0.591",
+  "xref": 11206
+ },
+ "1e8fe768db5442a3a19d8903093012d149d98210": {
+  "char": "合",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.995; next 台 0.437",
+  "xref": 11207
+ },
+ "91a2a597b3689b59d2c49202d87413bba0317db9": {
+  "char": "字",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.993; next 芓 0.452",
+  "xref": 11208
+ },
+ "1e48a5769ceb32a00da58cdb397130beaa2543c6": {
+  "char": "年",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.997; next 句 0.432",
+  "xref": 11209
+ },
+ "d7b589341edc2d5202f26ea0b4285fb73839342c": {
+  "char": "考",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.997; next 者 0.41",
+  "xref": 11210
+ },
+ "af476a7705c2e316b2b29981960566ed91379a6e": {
+  "char": "行",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.994; next 忨 0.41",
+  "xref": 11211
+ },
+ "f38ec6ff653c697395c9c9070d584c46c77b9a2f": {
+  "char": "指",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.997; next 栺 0.588",
+  "xref": 11216
+ },
+ "80ae3295ed8648e13fbed1dafe2ad7808de9f37f": {
+  "char": "政",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.995; next 改 0.473",
+  "xref": 11217
+ },
+ "590b811fdc813a6d4897c91454cc5b6d690f6e80": {
+  "char": "科",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.993; next 枓 0.531",
+  "xref": 11218
+ },
+ "7e368739b1ed1849e44d7aa5d3c49e5cab47d62a": {
+  "char": "訊",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.994; next 汛 0.497",
+  "xref": 11212
+ },
+ "b341e4bdfa96a5781e0ba5a9c509f1a79832e070": {
+  "char": "務",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.992; next 鴉 0.367",
+  "xref": 11213
+ },
+ "a5b9c162406e08dddb6edcf98cfadcc84ec76ae7": {
+  "char": "區",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.998; next 囁 0.416",
+  "xref": 11214
+ },
+ "9ca7e22eaaf22b80b58e78f2aa8ab5c057a791a0": {
+  "char": "參",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.99; next 滲 0.339",
+  "xref": 11215
+ },
+ "f5c90deed5e125d8a6d6b06bc07b5c88d9834c69": {
+  "char": "事",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.998; next 辜 0.493",
+  "xref": 11219
+ },
+ "2b42f78cef4ff15ef4c6f2c8c11876b1d71b5f8f": {
+  "char": "刷",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.997; next 浀 0.439",
+  "xref": 11220
+ },
+ "58afbaae118fc184239b5d2e3275912892c634d6": {
+  "char": "定",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.995; next 足 0.396",
+  "xref": 11221
+ },
+ "49c48110352f36c558faeeb4d607c29ab73c2cf8": {
+  "char": "府",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.996; next 庥 0.436",
+  "xref": 11222
+ },
+ "0074b6dcac4e7ed9fa2f1754e64e3e9bd5f6566b": {
+  "char": "楷",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.996; next 揩 0.73",
+  "xref": 11200
+ },
+ "3feb996df7c4b68a0f6ee16ff1d73da4063272fd": {
+  "char": "署",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.997; next 奢 0.437",
+  "xref": 11201
+ },
+ "6ec37e7acbda0b7f9a6f223fc405a192b8b48f69": {
+  "char": "腦",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.994; next 胴 0.447",
+  "xref": 11202
+ },
+ "0322e9bbe26a8c09de732141ae9575d1188e13f8": {
+  "char": "資",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.996; next 賢 0.402",
+  "xref": 11203
+ },
+ "8f200588c446bcf53cd616fb931dfe935369eac8": {
+  "char": "鳴",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.996; next 嗚 0.496",
+  "xref": 11232
+ },
+ "01d1d94e737c652fca0f24dd8b38e6e6d8a69fdc": {
+  "char": "與",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.995; next 興 0.388",
+  "xref": 11230
+ },
+ "25a59683d9b915a24745e0c70095d4092ac41655": {
+  "char": "語",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.998; next 峿 0.463",
+  "xref": 11231
+ },
+ "535f5e2c415cf64cdc3ab5cd2a66bf2807e82b2e": {
+  "char": "法",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.994; next 佉 0.675",
+  "xref": 11240
+ },
+ "40c73b09194aa1ff377f84f5e6fc7f81f8a20526": {
+  "char": "表",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.993; next 哀 0.374",
+  "xref": 11241
+ },
+ "77fd0565bb2af3a000db1b7a7aca3bbfacd598e1": {
+  "char": "一",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.997; next — 0.803",
+  "xref": 11233
+ },
+ "66a776e36683cee7ca0d27ed61efff3774059d2e": {
+  "char": "二",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.994; next 匚 0.289",
+  "xref": 11234
+ },
+ "83267b69b909faab9e8fdec2004a33bc18ad89b4": {
+  "char": "三",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.998; next 竺 0.393",
+  "xref": 11235
+ },
+ "dc29bb84ba2583dd4b03ce79b34fb7d19b552a20": {
+  "char": "分",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.993; next 公 0.371",
+  "xref": 11236
+ },
+ "6ea5b0febe7ac37bda34374f1ab41f296036b349": {
+  "char": "引",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.996; next 弣 0.358",
+  "xref": 11237
+ },
+ "f2a321dc549aa6efd8f84379a3f8fa814f9ca066": {
+  "char": "文",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.992; next 爻 0.411",
+  "xref": 11238
+ },
+ "6974b0654e638da7dd5d6d3f2d452a5ee272ffcc": {
+  "char": "月",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.996; next 幵 0.463",
+  "xref": 11239
+ },
+ "272ecc444dd9c7bdcecbf423f15df1377266dad1": {
+  "char": "編",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.996; next 楄 0.553",
+  "xref": 11254
+ },
+ "991db9b988291449ef044009e93c657b8c4cd802": {
+  "char": "漢",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.996; next 嫨 0.554",
+  "xref": 11242
+ },
+ "d35cc09d899f2c60e3ba27760e07aed88f7e7d53": {
+  "char": "零",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.994; next 雱 0.441",
+  "xref": 11243
+ },
+ "5df95d10bc57d3e5071ae2366d36920f033e89cc": {
+  "char": "電",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.996; next 霆 0.45",
+  "xref": 11244
+ },
+ "35dfe6a9df125a503ca2b4588ee6803382114b0d": {
+  "char": "體",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.998; next 醴 0.51",
+  "xref": 5
+ },
+ "025357c32004763b27ee5ff209dffaca85e589c1": {
+  "char": "基",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.998; next 惎 0.577",
+  "xref": 6
+ },
+ "9f40b97537def22b7e5c90ef67cabecad5c5ddc7": {
+  "char": ")",
+  "source": "Times New Roman at 117 px/em, IoU 0.749; next ) 0.747; low confidence: bold heading face, matched at regular weight",
+  "xref": 8
+ },
+ "c68c9aecb0d2fa3457ca9273b4400733a22fc01d": {
+  "char": "(",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.834; next ( 0.757",
+  "xref": 7
+ },
+ "c6f8e0f4627c21e73069ecfb0fa68764a52ecad3": {
+  "char": "謝",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.995; next 榭 0.441",
+  "xref": 9
+ },
+ "3e80723c34f405ddd4c907548c9ee11b990b2a78": {
+  "char": "礎",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.966; next 檚 0.563",
+  "xref": 10
+ },
+ "f0988d1ea72b8b9fe0e1b1ccdc72fb1b1a58fef0": {
+  "char": "第",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.996; next 笫 0.436",
+  "xref": 11
+ },
+ "be5664e6cb7f4019ddf96888c45e339f680dd40c": {
+  "char": "部",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.995; next 郃 0.462",
+  "xref": 12
+ },
+ "2228793f7902f442205d66d1fdaa8be4ffef9f67": {
+  "char": "《",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.999; next 《 0.839",
+  "xref": 13
+ },
+ "d2d503025859b99a15012a9b385d63df92efc8af": {
+  "char": "》",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.997; next 》 0.774",
+  "xref": 14
+ },
+ "5db4db61cbe6f0bb872fdaf6de8710b33a1296d6": {
+  "char": "背",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.626; next 育 0.419; low confidence: bold heading face, matched at regular weight",
+  "xref": 20
+ },
+ "f0c7bbeae07c8b0f2bbd4e5fb0373ee1fb72746d": {
+  "char": "景",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.621; next ■ 0.424; low confidence: bold heading face, matched at regular weight",
+  "xref": 21
+ },
+ "5c70c71b6423ef6a2e8d50e37fa7be9d9181e9b0": {
+  "char": "文",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.611; next 父 0.394; low confidence: bold heading face, matched at regular weight",
+  "xref": 184
+ },
+ "436ac250b30fd74f77f8824a7098fca168d48ba0": {
+  "char": "中",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.632; next 屮 0.506; low confidence: bold heading face, matched at regular weight",
+  "xref": 182
+ },
+ "be34dd41a1d5c1fb8fd596a3811c9199abaf5859": {
+  "char": "引",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.628; next 甪 0.373; low confidence: bold heading face, matched at regular weight",
+  "xref": 183
+ },
+ "212586656224581fd03328664a26408c18c810a1": {
+  "char": "電",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.614; next ■ 0.465; low confidence: bold heading face, matched at regular weight",
+  "xref": 185
+ },
+ "c2980e71547a8fc72d05ab8ba3067bb903b581d9": {
+  "char": "腦",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.595; next ■ 0.493; low confidence: bold heading face, matched at regular weight",
+  "xref": 186
+ },
+ "dca59a260e9aedef248336603326aed7c4781b03": {
+  "char": "共",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.615; next 具 0.43; low confidence: bold heading face, matched at regular weight",
+  "xref": 187
+ },
+ "d4901a3e28d4e12354f9c537f2f04a915c89ce96": {
+  "char": "字",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.611; next 宇 0.451; low confidence: bold heading face, matched at regular weight",
+  "xref": 188
+ },
+ "2fa1d780acd4121693e099c91ef064e5576df669": {
+  "char": "考",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.617; next 者 0.388; low confidence: bold heading face, matched at regular weight",
+  "xref": 189
+ },
+ "1ee4b153597e40058e55b0a42c392dcad9518302": {
+  "char": "形",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.592; next 肜 0.381; low confidence: bold heading face, matched at regular weight",
+  "xref": 190
+ },
+ "e0ae9ed8c9946f438eb013bdab81c896217d1b6d": {
+  "char": "參",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.615; next ● 0.493; low confidence: bold heading face, matched at regular weight",
+  "xref": 191
+ },
+ "6db32280f2e99d7bfedf24a7eb8824c2c3915d01": {
+  "char": "指",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.636; next 栺 0.544; low confidence: bold heading face, matched at regular weight",
+  "xref": 192
+ },
+ "32f3924c87a891e073da3fa355b988f5c849e79d": {
+  "char": "界",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.615; next 舁 0.453; low confidence: bold heading face, matched at regular weight",
+  "xref": 193
+ },
+ "2e06d792ec7ef1a7edb762b73849535b4a65027b": {
+  "char": "面",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.634; next 而 0.496; low confidence: bold heading face, matched at regular weight",
+  "xref": 194
+ },
+ "b5cd05ba1f07b67486a1d703a7953d0ec9dc0e8d": {
+  "char": "通",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.623; next 逋 0.544; low confidence: bold heading face, matched at regular weight",
+  "xref": 224
+ },
+ "6a3dcaa0538f91b2c17d541e7764776488ad5b62": {
+  "char": "香",
+  "source": "DFKaiShu-W5 at 117 px/em, IoU 0.683; next 昋 0.545; low confidence: bold heading face, matched at regular weight",
+  "xref": 406
+ },
+ "077b1df430786a248fece9d86d05c557bcd9530d": {
+  "char": "電",
+  "source": "DFKaiShu-W5 at 117 px/em, IoU 0.668; next 雹 0.486; low confidence: bold heading face, matched at regular weight",
+  "xref": 408
+ },
+ "d93619370c60b8c763dc599e162eccd1976b779e": {
+  "char": "腦",
+  "source": "DFKaiShu-W5 at 117 px/em, IoU 0.658; next ■ 0.613; low confidence: bold heading face, matched at regular weight",
+  "xref": 407
+ },
+ "a11fc9230524975bc3135aafdc8ef3b204fd9455": {
+  "char": "表",
+  "source": "DFKaiShu-W5 at 117 px/em, IoU 0.659; next 衷 0.494; low confidence: bold heading face, matched at regular weight",
+  "xref": 409
+ },
+ "65ee9ab067a9ce8626679923cf4a9908aa7ff575": {
+  "char": "漢",
+  "source": "DFKaiShu-W5 at 117 px/em, IoU 0.66; next 潢 0.498; low confidence: bold heading face, matched at regular weight",
+  "xref": 410
+ },
+ "3936e78debd56ac0a2a64fa187530fd7930539a2": {
+  "char": "字",
+  "source": "DFKaiShu-W5 at 117 px/em, IoU 0.678; next 宇 0.591; low confidence: bold heading face, matched at regular weight",
+  "xref": 411
+ },
+ "50d56cb502a9d0527e5cef64367073f0a8d36976": {
+  "char": "形",
+  "source": "DFKaiShu-W5 at 117 px/em, IoU 0.657; next 肜 0.516; low confidence: bold heading face, matched at regular weight",
+  "xref": 412
+ },
+ "4a4ca55644f79d4c6b72511162a26d9d633b6f34": {
+  "char": "楷",
+  "source": "DFKaiShu-W5 at 117 px/em, IoU 0.675; next 揩 0.61; low confidence: bold heading face, matched at regular weight",
+  "xref": 413
+ },
+ "2934db48f916063ca63be20bc3eeea505be5468b": {
+  "char": "體",
+  "source": "DFKaiShu-W5 at 117 px/em, IoU 0.657; next ■ 0.608; low confidence: bold heading face, matched at regular weight",
+  "xref": 414
+ },
+ "6a6e9771e3657c2277e425071d1e80fb2df9acbf": {
+  "char": "基",
+  "source": "DFKaiShu-W5 at 117 px/em, IoU 0.692; next ▲ 0.481; low confidence: bold heading face, matched at regular weight",
+  "xref": 415
+ },
+ "e0b61f3c776620b27d88bd296ae2b9b1efc4b47f": {
+  "char": "礎",
+  "source": "DFKaiShu-W5 at 117 px/em, IoU 0.659; next ■ 0.504; low confidence: bold heading face, matched at regular weight",
+  "xref": 416
+ },
+ "ae4fd0d736c34c7e3d448499e2bab423542dc7af": {
+  "char": "部",
+  "source": "DFKaiShu-W5 at 117 px/em, IoU 0.667; next 郜 0.544; low confidence: bold heading face, matched at regular weight",
+  "xref": 417
+ },
+ "756b345c77711543096fd876bd28eb867ec452b4": {
+  "char": "件",
+  "source": "DFKaiShu-W5 at 117 px/em, IoU 0.685; next 伴 0.548; low confidence: bold heading face, matched at regular weight",
+  "xref": 418
+ },
+ "e524aed460ac0df197783ec0ad65d65ce5132af2": {
+  "char": "香",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.585; next 昏 0.412; low confidence: bold heading face, matched at regular weight",
+  "xref": 3552
+ },
+ "26218a3e4a0c4731b4b39dd57f6af817f149ddb1": {
+  "char": "港",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.534; next ■ 0.397; low confidence: bold heading face, matched at regular weight",
+  "xref": 3553
+ },
+ "13766f1e986015a3c38614bfde1bb95cb6a9f7b4": {
+  "char": "形",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.544; next 翪 0.397; low confidence: bold heading face, matched at regular weight",
+  "xref": 3554
+ },
+ "5d60c970d40fbd1575f824ff3ffa1dd536be51a7": {
+  "char": "基",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.583; next 惎 0.482; low confidence: bold heading face, matched at regular weight",
+  "xref": 3555
+ },
+ "42a2087de1aa0ccf8b513ed8ac1c272e84237774": {
+  "char": "礎",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.613; next 檚 0.495; low confidence: bold heading face, matched at regular weight",
+  "xref": 3556
+ },
+ "a530e30bc550388d1768a569647a4117ac95a554": {
+  "char": "部",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.53; next 郡 0.432; low confidence: bold heading face, matched at regular weight",
+  "xref": 3557
+ },
+ "91e9c5eea8e26ea4aeccddfb4f3a7880397625d9": {
+  "char": "件",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.624; next 仵 0.507; low confidence: bold heading face, matched at regular weight",
+  "xref": 3558
+ },
+ "8ac867da0dca0e7c92d841e8690b2ca8c23c3e8b": {
+  "char": "表",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.555; next ■ 0.394; low confidence: bold heading face, matched at regular weight",
+  "xref": 3559
+ },
+ "771f659109c2963ca491e5a9f75c3d0114903d7f": {
+  "char": "電",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.559; next ■ 0.48; low confidence: bold heading face, matched at regular weight",
+  "xref": 3560
+ },
+ "855627ef5d20c1cb4c87242ee006aa7ba0cc1992": {
+  "char": "腦",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.555; next ■ 0.512; low confidence: bold heading face, matched at regular weight",
+  "xref": 3561
+ },
+ "e0d718ebeb03b71a85ca3ff1066a1d27d36ba705": {
+  "char": "漢",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.523; next 暵 0.477; low confidence: bold heading face, matched at regular weight",
+  "xref": 3562
+ },
+ "69784e22c56e0da7def145f9db32aef9b9498c49": {
+  "char": "字",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.594; next 芓 0.434; low confidence: bold heading face, matched at regular weight",
+  "xref": 3563
+ },
+ "72367b7826aa5b7fcb6b00ae4f7b9c036ea68d2e": {
+  "char": "宋",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.587; next 未 0.446; low confidence: bold heading face, matched at regular weight",
+  "xref": 3564
+ },
+ "6a5a83a93192f8f098ada18902025b9e4ae0ee5a": {
+  "char": "體",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.593; next ■ 0.535; low confidence: bold heading face, matched at regular weight",
+  "xref": 3565
+ },
+ "f61c094a2ad22649d7ae0bf4de954037b50c294f": {
+  "char": "(",
+  "source": "DFKaiShu-W5 at 117 px/em, IoU 0.523; next I 0.453; low confidence: bold heading face, matched at regular weight",
+  "xref": 3566
+ },
+ "ceda52c2b312849f81817b8326c135261eb6cee7": {
+  "char": ")",
+  "source": "Times New Roman at 117 px/em, IoU 0.723; next ) 0.606; low confidence: bold heading face, matched at regular weight",
+  "xref": 3567
+ },
+ "f7c6dc88147dc8345634b4e49559f0a490689695": {
+  "char": "印",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.537; next 卬 0.509; low confidence: bold heading face, matched at regular weight",
+  "xref": 3568
+ },
+ "c6862665b2a27b47ba85c45ad662d84cf3d2bf70": {
+  "char": "刷",
+  "source": "MingLiU 3.21 at 117 px/em, IoU 0.574; next 刪 0.434; low confidence: bold heading face, matched at regular weight",
+  "xref": 3569
+ },
+ "0d7901fad68138e8bf75f71b5c00d72d76994405": {
+  "char": "目",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.72; next 毌 0.49; low confidence: bold heading face, matched at regular weight",
+  "xref": 3
+ },
+ "a6fe7738e1ad9588ccd12f0e62908944ba2fb787": {
+  "char": "錄",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.686; next 祿 0.454; low confidence: bold heading face, matched at regular weight",
+  "xref": 4
+ },
+ "9c1351f5e033a7011e563691e56ba5b28400815f": {
+  "char": "序",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.704; next 瘙 0.444; low confidence: bold heading face, matched at regular weight",
+  "xref": 18
+ },
+ "ef6a97512cb6e9a4edb3cdede128a3df677a77c4": {
+  "char": "言",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.734; next 售 0.491; low confidence: bold heading face, matched at regular weight",
+  "xref": 19
+ },
+ "b97271815c26d0f25f62d6b94db8d45b194eb98c": {
+  "char": "鳴",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.689; next 鳩 0.5; low confidence: bold heading face, matched at regular weight",
+  "xref": 257
+ },
+ "e3780d0173667264c610bc890034e64ea5b5ceb9": {
+  "char": "謝",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.707; next ■ 0.445; low confidence: bold heading face, matched at regular weight",
+  "xref": 258
+ },
+ "f0cc751e5bda58a52a5d4cfc65044ea41d62c34c": {
+  "char": "第",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.714; next 笫 0.451; low confidence: bold heading face, matched at regular weight",
+  "xref": 3526
+ },
+ "061f3e2da3f43f3bb2e9e27583d1cb59971b3a5d": {
+  "char": "部",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.697; next 鄐 0.462; low confidence: bold heading face, matched at regular weight",
+  "xref": 3527
+ },
+ "7763db4bc01b50659c32e902189a554be2f6e0f3": {
+  "char": "四",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.718; next 西 0.491; low confidence: bold heading face, matched at regular weight",
+  "xref": 3528
+ },
+ "f4d745177fbf512a0efcf1b4bc2765b0dde6c771": {
+  "char": "件",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.707; next 仵 0.507; low confidence: bold heading face, matched at regular weight",
+  "xref": 3529
+ },
+ "3d39deef50c36800cbecf3a5df1f3fbec9f7977e": {
+  "char": "印",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.714; next 卬 0.538; low confidence: bold heading face, matched at regular weight",
+  "xref": 3530
+ },
+ "61881809a0f0cbdf2581a4ab28dee82bfdd3b9cb": {
+  "char": "字",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.719; next 芓 0.429; low confidence: bold heading face, matched at regular weight",
+  "xref": 3531
+ },
+ "f353425ee9d3af414b65d47278785cf39051a487": {
+  "char": "(",
+  "source": "Times New Roman at 150 px/em, IoU 0.808; next ( 0.703",
+  "xref": 3532
+ },
+ "d6397ea5fdd01bb75e0ecc63a9ff58bbc5298ceb": {
+  "char": ")",
+  "source": "Times New Roman at 150 px/em, IoU 0.821; next ) 0.638",
+  "xref": 3533
+ },
+ "c7debbe4e860004c27674f4ef1da9739c55eebff": {
+  "char": "刷",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.698; next 剭 0.437; low confidence: bold heading face, matched at regular weight",
+  "xref": 3534
+ },
+ "bad8197848e1cd858464d0ce0d6b842cd270aa54": {
+  "char": "基",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.71; next 惎 0.515; low confidence: bold heading face, matched at regular weight",
+  "xref": 3535
+ },
+ "04de2a4fb052427a542e209dbf4044246a48050c": {
+  "char": "礎",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.699; next 檚 0.539; low confidence: bold heading face, matched at regular weight",
+  "xref": 3536
+ },
+ "c3c31befbc1ed9d6f07e2c7b0ac5beb6aa5c080e": {
+  "char": "表",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.718; next 夎 0.41; low confidence: bold heading face, matched at regular weight",
+  "xref": 3537
+ },
+ "09683d030f773fe41d1326a08cccf48494a618c8": {
+  "char": "分",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.664; next 芀 0.355; low confidence: bold heading face, matched at regular weight",
+  "xref": 3538
+ },
+ "1867abef7f4d4571ab69af90dc228d9be50ca2f6": {
+  "char": "《",
+  "source": "DFKaiShu-W5 at 150 px/em, IoU 0.604; next 《 0.588; low confidence: bold heading face, matched at regular weight",
+  "xref": 3539
+ },
+ "560993be6ee92537feecdf79e61d3b8758098f15": {
+  "char": "》",
+  "source": "DFKaiShu-W5 at 150 px/em, IoU 0.615; next 》 0.585; low confidence: bold heading face, matched at regular weight",
+  "xref": 3540
+ },
+ "42acf0d7fc30ffb4d9275a5cdfc99fa00b5ee463": {
+  "char": "香",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.694; next 昏 0.481; low confidence: bold heading face, matched at regular weight",
+  "xref": 3541
+ },
+ "ac17ce7e1ea9971db5e9ce7becc3ef9aa73faeaf": {
+  "char": "港",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.702; next 湝 0.394; low confidence: bold heading face, matched at regular weight",
+  "xref": 3542
+ },
+ "ef88b882dec68610ad47b04d3d5abcd980dcb875": {
+  "char": "漢",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.69; next 嫨 0.539; low confidence: bold heading face, matched at regular weight",
+  "xref": 3544
+ },
+ "b08f6670cfcbfd75623ec4f9c5556855a76c2163": {
+  "char": "電",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.74; next 霆 0.462; low confidence: bold heading face, matched at regular weight",
+  "xref": 3543
+ },
+ "f2502adb5c88848a1b264a928a597bfdfad8b944": {
+  "char": "腦",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.674; next ■ 0.456; low confidence: bold heading face, matched at regular weight",
+  "xref": 3545
+ },
+ "f97ff3d1f7ec10a708b0bc994a346affc0f6eee9": {
+  "char": "宋",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.705; next 釆 0.469; low confidence: bold heading face, matched at regular weight",
+  "xref": 3546
+ },
+ "4c946de7a95acd9d7f6b13882efdd1251288be36": {
+  "char": "形",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.68; next 邢 0.405; low confidence: bold heading face, matched at regular weight",
+  "xref": 3547
+ },
+ "e2cedc56058d9cbe44b8a0a478d8db4db515a76c": {
+  "char": "體",
+  "source": "MingLiU 3.21 at 150 px/em, IoU 0.707; next 醴 0.54; low confidence: bold heading face, matched at regular weight",
+  "xref": 3548
+ },
+ "0a38b95a3f558dfcbe63c0e1615f72a6e07c5797": {
+  "char": "《",
+  "source": "DFKaiShu-W5 at 167 px/em, IoU 0.564; next 《 0.537; low confidence: bold heading face, matched at regular weight",
+  "xref": 11246
+ },
+ "780f14dfc2726441e3d4aab82fd9a88aba8ed75c": {
+  "char": "》",
+  "source": "DFKaiShu-W5 at 167 px/em, IoU 0.563; next 》 0.534; low confidence: bold heading face, matched at regular weight",
+  "xref": 11247
+ },
+ "7292ed529f53ae85b5adb2009e1e3af87cae8bea": {
+  "char": "香",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.632; next 昏 0.462; low confidence: bold heading face, matched at regular weight",
+  "xref": 11248
+ },
+ "5f6b1f406535ca620d22a7bb3d7670f3d71d03c0": {
+  "char": "引",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.646; next 甲 0.404; low confidence: bold heading face, matched at regular weight",
+  "xref": 11249
+ },
+ "165c5f8bce1f1c1d34490ded49ff4fffa86ed80d": {
+  "char": "(",
+  "source": "Times New Roman at 167 px/em, IoU 0.777; next ( 0.666; low confidence: bold heading face, matched at regular weight",
+  "xref": 11250
+ },
+ "245abebbc20f3775ace0c11eb708f369a0fbf325": {
+  "char": ")",
+  "source": "Times New Roman at 167 px/em, IoU 0.785; next ) 0.602; low confidence: bold heading face, matched at regular weight",
+  "xref": 11251
+ },
+ "beaec3f856e06eb25996d44882f3ca55753efc88": {
+  "char": "刷",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.649; next ■ 0.433; low confidence: bold heading face, matched at regular weight",
+  "xref": 11252
+ },
+ "fb50a2f28fd389254201a07df9d6be11ab394a56": {
+  "char": "港",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.623; next ■ 0.418; low confidence: bold heading face, matched at regular weight",
+  "xref": 11253
+ },
+ "203adca727eb2c323f5a46482083a09a0624ba2a": {
+  "char": "漢",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.61; next 嫨 0.485; low confidence: bold heading face, matched at regular weight",
+  "xref": 11256
+ },
+ "218aae7d8b73796193a7160cc25e450f0cf52272": {
+  "char": "電",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.616; next ■ 0.459; low confidence: bold heading face, matched at regular weight",
+  "xref": 11255
+ },
+ "64fbef6a316572c9efe867bd19d4b888e06661e5": {
+  "char": "楷",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.648; next 揩 0.589; low confidence: bold heading face, matched at regular weight",
+  "xref": 11257
+ },
+ "0cd7f0b47861cee9ae7f3f82c6dc40acb04df741": {
+  "char": "腦",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.611; next ■ 0.502; low confidence: bold heading face, matched at regular weight",
+  "xref": 11258
+ },
+ "4f99e83febbb95a481d7731e3d7b0cbb02b82f83": {
+  "char": "印",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.651; next 卬 0.508; low confidence: bold heading face, matched at regular weight",
+  "xref": 11259
+ },
+ "8d008efc0b3a93e3de15c2d1375d67407f397aaa": {
+  "char": "字",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.608; next 宇 0.424; low confidence: bold heading face, matched at regular weight",
+  "xref": 11260
+ },
+ "f2e1b0e571016c7532ff01f95ba7c47316d68268": {
+  "char": "考",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.614; next 者 0.388; low confidence: bold heading face, matched at regular weight",
+  "xref": 11261
+ },
+ "bcfa16b18dc1bf842b2215f60424a5479ad68be5": {
+  "char": "體",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.633; next ■ 0.543; low confidence: bold heading face, matched at regular weight",
+  "xref": 11262
+ },
+ "64ff30cdb01dbb46a5fd3f9b9ecebdacd661644b": {
+  "char": "形",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.61; next 肜 0.396; low confidence: bold heading face, matched at regular weight",
+  "xref": 11264
+ },
+ "1b5ed116e4473e8fa16950959db042974e97b2ad": {
+  "char": "宋",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.617; next 朱 0.453; low confidence: bold heading face, matched at regular weight",
+  "xref": 11263
+ },
+ "e6d88a24172d15039c729ca35726031cd5303d12": {
+  "char": "參",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.616; next ● 0.492; low confidence: bold heading face, matched at regular weight",
+  "xref": 11265
+ },
+ "77b68749c87baafc81c5a1c2c60abdbe2be92c55": {
+  "char": "指",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.649; next 栺 0.549; low confidence: bold heading face, matched at regular weight",
+  "xref": 11266
+ },
+ "8f1533ec0aa371b0cc7815e7e0b006b6287e32e8": {
+  "char": "第",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.62; next 笫 0.457; low confidence: bold heading face, matched at regular weight",
+  "xref": 264
+ },
+ "dbfc7fef4d2a79c7377a58e46360bf05c3c3ae81": {
+  "char": "部",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.616; next 鄐 0.461; low confidence: bold heading face, matched at regular weight",
+  "xref": 265
+ },
+ "cf90b51cd0cf0a22c628f8d9a9e83b5159803034": {
+  "char": "一",
+  "source": "DFKaiShu-W5 at 167 px/em, IoU 0.813; next ﹂ 0.634; corrected to 一: the contents page (p. 2) lists this title as 第一部分",
+  "xref": 266
+ },
+ "30fc17c0a8100978de46726947d3c11b52b03a53": {
+  "char": "分",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.595; next 芀 0.365; low confidence: bold heading face, matched at regular weight",
+  "xref": 267
+ },
+ "eebf65fe8966b17b412da190cb80f70bdee5ff9a": {
+  "char": "二",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.59; next 匚 0.368; low confidence: bold heading face, matched at regular weight",
+  "xref": 386
+ },
+ "36d32a1e961d798ea82dd74e5c622d1460f0eba4": {
+  "char": "基",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.619; next 惎 0.468; low confidence: bold heading face, matched at regular weight",
+  "xref": 388
+ },
+ "9df4643a0538dc86eb4d5337b0867eae5f1960ca": {
+  "char": "礎",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.63; next 檚 0.504; low confidence: bold heading face, matched at regular weight",
+  "xref": 389
+ },
+ "939028763edf5b9f645fda0a6688b20de87077ac": {
+  "char": "表",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.616; next ■ 0.398; low confidence: bold heading face, matched at regular weight",
+  "xref": 390
+ },
+ "4fd23405d200dc3ba4cfd408076fd44a02ae090e": {
+  "char": "件",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.639; next 仵 0.483; low confidence: bold heading face, matched at regular weight",
+  "xref": 399
+ },
+ "37c6a5a1f796bcecd9bfd8b28322e6d64e047191": {
+  "char": "三",
+  "source": "MingLiU 3.21 at 167 px/em, IoU 0.59; next 主 0.456; low confidence: bold heading face, matched at regular weight",
+  "xref": 3380
+ }
+}

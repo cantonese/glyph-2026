@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.DS_Store
+# inputs are not committed: inputs.lock.json records each one by name, source and SHA-256
+/inputs/
+# build outputs: rebuilt from the code, the decisions and the inputs
+/build/
+*.ttf
+*.ttc
+*.otf
+*.traineddata
+build.log
